@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "PSICOLOGÍA DE ADULTOS", "tema": "PEDIR AYUDA", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Cuándo es momento *de ir al psicólogo*?", "subtitulo": "Señales de que no tienes que esperar más."},
+  {"tipo": "cita", "cita": "No hace falta *tocar fondo* para pedir ayuda"},
+  {"tipo": "lista", "titulo": "Señales para *consultar*", "numerada": true, "items": ["Llevas **semanas** sin ser tú", "Te cuesta **dormir, comer o concentrarte**", "La **ansiedad** decide por ti", "Evitas planes que **antes disfrutabas**", "Afecta a tu **trabajo o tu familia**"], "aviso": true},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Ir al psicólogo es para casos graves.", "realidad": "Consultar **pronto** suele ayudar más y antes. Es cuidar tu salud, **no un fracaso**."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Ponle nombre", "Escribe qué te pasa y desde cuándo."], ["Cuéntaselo a alguien", "Una persona de confianza."], ["Pide una primera cita", "Para orientarte, sin compromiso."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

@@ -1,0 +1,8 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "PERMISO POR DUELO", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "El duelo *necesita tiempo*", "subtitulo": "Lo que cambia con el nuevo permiso por fallecimiento."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["Nuevo **Real Decreto-ley 42/2026**", "En vigor desde el **26 de noviembre**", "Ahora se llama **permiso por duelo**", "Hasta **10 días laborables** por cónyuge, pareja, padres o hijos"]},
+  {"tipo": "mito", "titulo": "Qué *significa*", "mito": "Al volver al trabajo, el duelo ya ha pasado.", "realidad": "El duelo **no tiene plazos** ni etapas fijas. Volver al trabajo **no es el final** del duelo."},
+  {"tipo": "pasos", "titulo": "Qué puedes *hacer*", "pasos": [["Infórmate de tu permiso", "Consulta con tu empresa o RR. HH."], ["Respeta tu ritmo", "Cada persona vive la pérdida a su manera."], ["Pide ayuda si no remite", "Si el dolor bloquea tu día a día."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
