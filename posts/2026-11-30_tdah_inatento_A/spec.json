@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "EVALUACIÓN NEUROPSICOLÓGICA", "tema": "TDAH INATENTO", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Está en las nubes *y no molesta*?", "subtitulo": "El TDAH que pasa desapercibido."},
+  {"tipo": "cita", "cita": "No todo TDAH *se mueve*: a veces solo se despista"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si no es inquieto, no puede ser TDAH.", "realidad": "Existe una **presentación inatenta**: sin hiperactividad visible, con **despistes y desorganización**."},
+  {"tipo": "lista", "titulo": "Señales que merecen una *valoración*", "numerada": true, "items": ["Pierde el hilo y **parece no escuchar**", "**Olvida** material y tareas", "Empieza y **no termina**", "Se distrae con **cualquier cosa**", "Le cuesta **organizarse**"], "aviso": true},
+  {"tipo": "tarjetas", "titulo": "Qué mira la *evaluación*", "tarjetas": [["Atención", "Sostenida y selectiva"], ["Funciones ejecutivas", "Planificar, organizarse"], ["Aprendizaje", "Lectura, escritura, cálculo"], ["Emociones y sueño", "Otras causas posibles"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Observa y anota", "Qué le cuesta, dónde y desde cuándo."], ["Habla con su tutor", "¿Lo ven también en clase?"], ["Pide una valoración", "Para entenderle, no para etiquetarle."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

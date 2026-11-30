@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "FAMILIAS RECONSTITUIDAS", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Nueva familia, *nuevas rutinas*", "subtitulo": "Lo que dice un estudio español."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["Estudio con **413 personas** de 14 a 25 años", "Lo más difícil: **adaptarse a nuevos hábitos** y rutinas", "Después: **conflictos con exparejas** y sentir menos atención"]},
+  {"tipo": "cita", "cita": "Quien lo vive de cerca *ve menos dificultades* que quien lo imagina"},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Rutinas", "Cambiar hábitos cuesta"], ["Vínculos", "Necesitan tiempo"], ["Roles claros", "Quién decide qué"], ["No solo problemas", "También fortalezas"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Pactad rutinas", "Pocas, claras y explicadas."], ["Cuidad la relación con cada hijo", "Ratos a solas con su padre o madre."], ["Coordinaos entre adultos", "Sin poner a los hijos en medio."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
