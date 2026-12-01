@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "PSICOLOGÍA INFANTIL", "tema": "RABIETAS EN FIESTAS", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Más rabietas *en diciembre*?", "subtitulo": "Cuando las fiestas desbordan a los peques."},
+  {"tipo": "cita", "cita": "No es que se porte peor: *es que está desbordado*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "En Navidad hay que aguantar: es solo un mes.", "realidad": "Cambios de horario, ruido y emociones **se acumulan**. Un poco de **previsibilidad** lo cambia todo."},
+  {"tipo": "lista", "titulo": "Señales que merecen una *consulta*", "numerada": true, "items": ["Rabietas **muy intensas** casi a diario", "Duran **mucho más** de lo habitual para su edad", "Se **hace daño** o hace daño a otros", "Siguen igual **pasadas las fiestas**"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Anticipa el plan", "Cuéntale qué va a pasar y quién estará."], ["Cuida sueño y comidas", "Sus anclas, también en fiestas."], ["Busca un rincón tranquilo", "Pausas lejos del ruido."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

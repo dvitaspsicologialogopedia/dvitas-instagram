@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "FOTOS DE NAVIDAD", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Subes sus fotos *de Navidad*?", "subtitulo": "Lo que dice la investigación sobre el sharenting."},
+  {"tipo": "lista", "titulo": "Qué *sabemos*", "items": ["Revisión de **12 estudios** (2016-2024)", "Muchos niños sienten **malestar** y piden **retirar fotos**", "Nombre, fecha o cara crean una **huella digital duradera**"]},
+  {"tipo": "cita", "cita": "Su foto de hoy *es su huella de mañana*"},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Privacidad", "También es suya"], ["Su opinión", "Cuenta, según su edad"], ["Huella digital", "Difícil de borrar"], ["Seguridad", "Menos datos, menos riesgo"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Pregúntale antes", "«¿Te parece bien que la suba?»"], ["Comparte en privado", "Grupo familiar mejor que perfil público."], ["Evita datos y caras", "Sin colegio, nombre ni ubicación."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
