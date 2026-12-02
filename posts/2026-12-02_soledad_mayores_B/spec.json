@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "SOLEDAD EN MAYORES", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "La soledad que dura *también pesa*", "subtitulo": "Lo que dice un estudio nuevo sobre las personas mayores."},
+  {"tipo": "tarjetas", "titulo": "Qué ha *pasado*", "tarjetas": [["4.090 personas", "Seguidas en el tiempo (Nature Communications, 2026)"], ["Soledad persistente", "Se asocia a peor ánimo, sueño y dolor"], ["Romper el aislamiento", "Se asocia a más felicidad y mejor cognición"], ["En España", "Más de la mitad lleva más de 5 años sintiéndola"]]},
+  {"tipo": "cita", "cita": "Soledad no es estar solo: *es tener menos vínculos de los que deseas*"},
+  {"tipo": "lista", "titulo": "Qué *significa*", "items": ["La soledad que se **alarga** pesa en la salud física y mental", "Puede verse como **tristeza, mal sueño o dolor**", "Hay ayuda eficaz: **terapia psicológica** y actividades en grupo", "Ayudar **sin infantilizar**: respetando su autonomía"]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *estas fiestas*", "pasos": [["Llama con calma", "Una conversación sin prisa vale mucho."], ["Invítale a un plan", "Un paseo, un café, una comida."], ["Mira más allá de diciembre", "El vínculo se cuida todo el año."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

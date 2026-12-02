@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "LOGOPEDIA INFANTIL", "tema": "TARTAMUDEZ INFANTIL", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Se atasca *al hablar*?", "subtitulo": "Tartamudez infantil: cuándo esperar y cuándo consultar."},
+  {"tipo": "cita", "cita": "No necesita que acabes su frase: *necesita tiempo para decirla*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si no le haces caso, se le pasa solo.", "realidad": "Entre los 2 y los 5 años muchas repeticiones son **normales**. Pero si hay **tensión o bloqueos**, conviene valorarlo pronto."},
+  {"tipo": "lista", "titulo": "Señales que merecen una *consulta*", "numerada": true, "items": ["**Bloqueos** con tensión en la cara o el cuerpo", "Alarga sonidos: **«mmmmamá»**", "Dura **más de 6 meses**", "Se frustra o **evita hablar**", "Hay **antecedentes** en la familia"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Habla tú más despacio", "Tu ritmo calmado es su modelo."], ["No digas «respira» ni «despacio»", "Aumenta la presión al hablar."], ["Escucha hasta el final", "Mírale y espera, sin completar."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
