@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "MITOS VS REALIDAD", "tema": "ELOGIAR EL ESFUERZO", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Le dices *«qué listo eres»*?", "subtitulo": "Mito de la semana: cómo elogiar para que lo siga intentando."},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Decirle que es listo le da seguridad y le motiva.", "realidad": "Elogiar **cómo lo ha hecho** (esfuerzo, estrategia) suele ayudar más a **no rendirse** ante lo difícil."},
+  {"tipo": "cita", "cita": "No elogies lo que es: *elogia lo que hace*"},
+  {"tipo": "tarjetas", "titulo": "Cambia la *frase*", "tarjetas": [["«Qué listo eres»", "«Has probado varias formas hasta dar con ella»"], ["«Eres un artista»", "«Cuánto detalle has puesto en los colores»"], ["«Qué fácil te ha salido»", "«Esto te costó y no lo dejaste»"], ["«No pasa nada, no es lo tuyo»", "«Todavía no te sale. ¿Qué probamos?»"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Describe lo que ves", "«Has ordenado todas las piezas tú solo»."], ["Añade «todavía»", "Convierte el «no puedo» en «aún no»."], ["Pregunta por el proceso", "«¿Cómo lo has conseguido?»"]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

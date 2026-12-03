@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "DÍA DE LA DISCAPACIDAD", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Discapacidad: *1 de cada 6*", "subtitulo": "Hoy, 3 de diciembre: qué dice la OMS y qué puedes hacer tú."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["La OMS actualizó su ficha el **1 de diciembre**", "Unos **1.300 millones** de personas viven con una discapacidad importante", "Es cerca del **16 %** de la población mundial"]},
+  {"tipo": "cita", "cita": "La discapacidad no está solo en la persona: *también en las barreras del entorno*"},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Entorno", "Un mismo diagnóstico pesa más o menos según los apoyos"], ["Invisibles", "Audición, lenguaje o aprendizaje no siempre se ven"], ["Salud", "Aún hay barreras para acceder a la atención"], ["Familia", "Lo que normalizamos en casa se aprende"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Habla de la diferencia con naturalidad", "Responde a sus preguntas sin hacerlas callar."], ["Pregunta antes de ayudar", "«¿Te echo una mano?» respeta su autonomía."], ["Comunica de forma clara", "Mira a la cara, frases cortas y apoyos visuales."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
