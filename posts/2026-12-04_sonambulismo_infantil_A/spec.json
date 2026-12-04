@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "TRASTORNOS DEL SUEÑO", "tema": "SONAMBULISMO", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Camina *dormido* por la noche?", "subtitulo": "3 señales para consultar."},
+  {"tipo": "cita", "cita": "Parece despierto, pero *su cerebro sigue dormido*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Nunca hay que despertar a un sonámbulo: es peligroso.", "realidad": "No es peligroso, pero suele **desorientarle**. Mejor **guiarle con calma** de vuelta a la cama."},
+  {"tipo": "lista", "titulo": "3 señales para *consultar*", "numerada": true, "items": ["Episodios **varias veces por semana**", "Conductas de **riesgo**: salir de casa, escaleras, golpes", "**Ronquidos**, pausas al respirar o **sueño de día**"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Casa segura", "Cierra puertas y ventanas; sin obstáculos ni literas altas."], ["Que no le falte sueño", "Dormir poco aumenta los episodios."], ["Anota las noches", "Hora, frecuencia y qué hace."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

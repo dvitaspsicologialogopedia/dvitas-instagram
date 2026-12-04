@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "AUTISMO Y CAMBIOS", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Autismo: cuando el cambio *pesa*", "subtitulo": "Un estudio siguió a 139 menores durante unos 4 años."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["Siguieron a **139 menores con autismo** de 6 a 16 años", "Más **rituales y resistencia al cambio** al inicio...", "...anticiparon más **ansiedad y tristeza** años después"]},
+  {"tipo": "cita", "cita": "La rutina puede calmar hoy, *pero no tiene que ser la única herramienta*"},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Observar", "La resistencia al cambio da pistas sobre su bienestar"], ["Distinguir", "No todo es autismo: también puede haber ansiedad"], ["Anticipar", "Detectar pronto ayuda antes de la adolescencia"], ["Sin alarma", "Es una relación, no una causa"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Anticipa la Navidad", "Calendario visual con visitas, viajes y cenas."], ["Cambios poco a poco", "Uno cada vez y con aviso previo."], ["Un rincón tranquilo", "Un lugar al que retirarse si se agobia."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
