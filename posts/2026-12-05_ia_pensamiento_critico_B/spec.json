@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "IA Y ADOLESCENTES", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Se cree todo lo que *dice la IA?*", "subtitulo": "La APA pide enseñar a los adolescentes a cuestionarla."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["La **APA** publica una guía de alfabetización en IA", "Pide que **todos los adolescentes** aprendan a cuestionarla", "Prioriza el **pensamiento crítico**, no solo saber usarla"]},
+  {"tipo": "cita", "cita": "Que suene seguro *no significa que sea cierto*"},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Parece fiable", "Pero puede tener errores importantes"], ["Tiene sesgos", "Puede repetir mitos y creencias anticuadas"], ["Contenido falso", "Imágenes, vídeos y audios muy realistas"], ["Salud mental", "Los sesgos también llegan a estos temas"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Preguntad juntos", "Haced una consulta y revisad la respuesta."], ["¿De dónde sale?", "Buscad la fuente y comparadla con otra."], ["Otra mirada", "¿Qué diría alguien que piensa distinto?"]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

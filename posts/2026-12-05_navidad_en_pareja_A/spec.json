@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "PAREJAS", "tema": "NAVIDAD EN PAREJA", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "Navidad: ¿con tu familia *o la mía?*", "subtitulo": "Cómo decidirlo sin acabar discutiendo."},
+  {"tipo": "cita", "cita": "No compitáis entre familias: *sois un equipo*"},
+  {"tipo": "lista", "titulo": "Señales de que las fiestas *os pesan*", "numerada": true, "items": ["Discutís **cada año** por el reparto", "Uno de los dos **cede siempre**", "Llegáis a las cenas **ya enfadados**", "Sentís **culpa** decidáis lo que decidáis", "Tras las fiestas, **más distancia** entre vosotros"], "aviso": true},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si quieres a tu familia, tienes que ir a todo.", "realidad": "Cuidar a la familia **no es estar en todas partes**. Podéis poner límites con cariño."},
+  {"tipo": "pasos", "titulo": "Lo que sí podéis hacer *hoy*", "pasos": [["Hablad antes", "Con calma, lejos de las fechas clave."], ["Repartid o alternad", "Una noche con cada familia, o por años."], ["Frente común", "Cada uno lo cuenta a su familia."], ["Algo solo vuestro", "Reservad un rato para los dos."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
