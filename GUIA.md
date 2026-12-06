@@ -11,7 +11,7 @@ Contenido que se **guarde, se comparta y genere conversación**, y que lleve a l
 | Todos los días | Carrusel A (azul, eje del día) 13:30 + Carrusel B (crema, actualidad) 18:00 | Del A | Del B, 20:30 |
 
 - Carruseles: Instagram, Facebook, TikTok (fotos) y Google Business (publicación con la primera imagen).
-- Stories: portada y CTA del carrusel **azul** (dos stories, 13:35 y 19:00). Los crema no van a stories.
+- Stories: portada y CTA del carrusel **azul** (dos stories, 13:35 y 19:00), siempre con `story_1.jpg` y `story_2.jpg` (1080×1920 nativas, a sangre y sin botón DESLIZA, que `render.py` genera solo en el azul). Nunca subir `slide_*.jpg` como story: se ven recortadas. Los crema no van a stories.
 - Reels (del crema): Instagram, TikTok y Facebook Reel. YouTube aún no está conectado.
 
 ## Música de los Reels
