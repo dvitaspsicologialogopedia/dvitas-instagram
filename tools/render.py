@@ -80,11 +80,13 @@ def sparkle(d, cx, cy, r, fill):
     d.polygon(pts, fill=fill)
 
 
-def decor(im, th, i, portada=False):
+def decor(im, th, i, portada=False, circulos=True):
     ov = Image.new("RGBA", im.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(ov)
     big = 300 + (i % 3) * 40
-    if th.azul:
+    if not circulos:
+        pass
+    elif th.azul:
         d.ellipse([W - big + 60, -big + 120, W + big + 60, big + 120], fill=(255, 255, 255, 34))
         d.ellipse([-220, H - 260, 220, H + 180], fill=TEAL + (150,))
     else:
@@ -248,6 +250,163 @@ def aviso(d, th, y):
 
 
 # ---------- render ----------
+def draw_slide(s, i, n, th, eje, tema, base=None, story=False):
+    """Dibuja una slide 1080x1350. base: fondo RGBA ya decorado (para stories)."""
+    t = s["tipo"]
+    first, last = i == 1, i == n
+    if base is None:
+        im = Image.new("RGBA", (W, H), th.bg + (255,))
+        decor(im, th, i, portada=(t == "portada"))
+    else:
+        im = base
+        decor(im, th, i, portada=(t == "portada"), circulos=False)
+    d = ImageDraw.Draw(im)
+    pill(d, eje, tema)
+    top = 300
+    if t == "portada":
+        y = rich_title(d, th, s["titulo"], 470, 104)
+        if s.get("subtitulo"):
+            paragraph(d, th.body, s["subtitulo"], y + 34, 38, maxw=W - 2 * M - 40)
+        if not story:
+            swipe(d, th)
+    elif t == "lista":
+        y = rich_title(d, th, s["titulo"], top, 76) + 40
+        fr, fbb = font("Poppins-Regular.ttf", 33), font("Poppins-Bold.ttf", 33)
+        items = s["items"][:6]
+        gap = 18 if len(items) <= 4 else 12
+        for k, it in enumerate(items, 1):
+            lines = rich_lines(d, it, fr, fbb, W - 2 * M - 120)
+            hgt = 40 + len(lines) * 44
+            card(d, th, [M, y, W - M, y + hgt])
+            cy = y + hgt // 2
+            if s.get("numerada"):
+                d.ellipse([M + 26, cy - 22, M + 70, cy + 22], fill=NARANJA)
+                fn = font("Poppins-Bold.ttf", 24)
+                d.text((M + 48 - d.textlength(str(k), font=fn) / 2, cy - 17), str(k), font=fn, fill=BLANCO)
+            else:
+                d.rounded_rectangle([M + 32, cy - 14, M + 60, cy + 14], radius=8, fill=NARANJA)
+            yy = y + 20
+            for ln in lines:
+                draw_rich(d, ln, M + 96, yy, fr, fbb, BLANCO if th.azul else CUERPO, BLANCO if th.azul else TEAL)
+                yy += 44
+            y += hgt + gap
+        if s.get("aviso"):
+            aviso(d, th, y + 14)
+    elif t == "pasos":
+        y = rich_title(d, th, s["titulo"], top, 76) + 40
+        ft, fs = font("Poppins-Bold.ttf", 36), font("Poppins-Regular.ttf", 30)
+        for k, (pt, ps) in enumerate(s["pasos"][:4], 1):
+            lines = wrap(d, ps, fs, W - 2 * M - 160)
+            hgt = max(130, 74 + len(lines) * 40)
+            card(d, th, [M, y, W - M, y + hgt], solid=True)
+            d.ellipse([M + 28, y + 28, M + 104, y + 104], fill=TEAL)
+            d.text((M + 66 - d.textlength(str(k), font=ft) / 2, y + 40), str(k), font=ft, fill=BLANCO)
+            d.text((M + 130, y + 24), pt, font=ft, fill=TEAL)
+            yy = y + 74
+            for ln in lines:
+                d.text((M + 130, yy), ln, font=fs, fill=CUERPO)
+                yy += 40
+            y += hgt + 18
+    elif t == "tarjetas":
+        y = rich_title(d, th, s["titulo"], top, 76) + 40
+        items = s["tarjetas"][:4]
+        cw = (W - 2 * M - 26) // 2
+        ft, fs = font("Poppins-Bold.ttf", 34), font("Poppins-Regular.ttf", 28)
+        rows = [items[r:r + 2] for r in range(0, len(items), 2)]
+        for row in rows:
+            hs = []
+            for ct, cx in row:
+                hs.append(20 + len(wrap(d, ct, ft, cw - 56)) * 44 + 12 + len(wrap(d, cx, fs, cw - 56)) * 38 + 30)
+            hgt = max(hs)
+            for c, (ct, cx) in enumerate(row):
+                x0 = M + c * (cw + 26)
+                card(d, th, [x0, y, x0 + cw, y + hgt], solid=True)
+                col = TEAL if (rows.index(row) + c) % 2 == 0 else NARANJA
+                d.rounded_rectangle([x0 + 28, y + 28, x0 + 70, y + 36], radius=4, fill=col)
+                yy = y + 50
+                for ln in wrap(d, ct, ft, cw - 56):
+                    d.text((x0 + 28, yy), ln, font=ft, fill=col)
+                    yy += 44
+                yy += 8
+                for ln in wrap(d, cx, fs, cw - 56):
+                    d.text((x0 + 28, yy), ln, font=fs, fill=CUERPO)
+                    yy += 38
+            y += hgt + 24
+        if s.get("nota"):
+            paragraph(d, th.body, s["nota"], y + 10, 32)
+    elif t == "mito":
+        y = rich_title(d, th, s.get("titulo", "¿Mito o realidad?"), top, 76) + 40
+        ftag = font("Poppins-Bold.ttf", 26)
+        for tag, txt, col in (("MITO", s["mito"], NARANJA), ("REALIDAD", s["realidad"], TEAL)):
+            if tag == "MITO":
+                fr = fbb = font("Poppins-Bold.ttf", 36)
+                txt = "«" + txt.strip("«»\"") + "»"
+            else:
+                fr, fbb = font("Poppins-Regular.ttf", 32), font("Poppins-Bold.ttf", 32)
+            lh = 50 if tag == "MITO" else 44
+            lines = rich_lines(d, txt, fr, fbb, W - 2 * M - 90)
+            hgt = 96 + len(lines) * lh
+            card(d, th, [M, y, W - M, y + hgt], solid=True)
+            d.rounded_rectangle([M, y, M + 12, y + hgt], radius=6, fill=col)
+            d.text((M + 44, y + 28), tag, font=ftag, fill=col)
+            yy = y + 78
+            for ln in lines:
+                draw_rich(d, ln, M + 44, yy, fr, fbb, TINTA if tag == "MITO" else CUERPO, TINTA)
+                yy += lh
+            y += hgt + 26
+    elif t == "cita":
+        fq = font("Poppins-Bold.ttf", 220)
+        d.text((M - 10, 330), "«", font=fq, fill=NARANJA)
+        y = rich_title(d, th, s["cita"].strip("«»\"“” "), 590, 88, maxlines=4)
+        if s.get("autor"):
+            paragraph(d, th.muted, s["autor"], y + 24, 30)
+    elif t == "datos":
+        y = rich_title(d, th, s["titulo"], top, 76) + 40
+        filas = s["filas"][:6]
+        hgt = 50 + len(filas) * 112
+        card(d, th, [M, y, W - M, y + hgt], solid=True)
+        fl, fv = font("Poppins-Medium.ttf", 32), font("Poppins-Bold.ttf", 32)
+        yy = y + 36
+        for etapa, frac, etiqueta in filas:
+            d.text((M + 34, yy), etapa, font=fl, fill=CUERPO)
+            d.text((W - M - 34 - d.textlength(etiqueta, font=fv), yy), etiqueta, font=fv, fill=TEAL)
+            yy += 50
+            d.rounded_rectangle([M + 34, yy, W - M - 34, yy + 20], radius=10, fill=(0xDD, 0xE3, 0xE3))
+            d.rounded_rectangle([M + 34, yy, M + 34 + int((W - 2 * M - 68) * max(0.05, min(1, frac))), yy + 20],
+                                radius=10, fill=TEAL)
+            yy += 62
+        if s.get("nota"):
+            paragraph(d, th.muted, s["nota"], y + hgt + 24, 26, italic=True)
+    elif t == "cta":
+        y = rich_title(d, th, s.get("titulo", "Guárdalo y *envíaselo* a quien lo necesite"), top, 80) + 40
+        fb = font("Poppins-Bold.ttf", 38)
+        btn = "Reserva tu cita en la bio"
+        d.rounded_rectangle([M, y, M + d.textlength(btn, font=fb) + 90, y + 92], radius=46, fill=NARANJA)
+        d.text((M + 45, y + 20), btn, font=fb, fill=BLANCO)
+        y += 130
+        card(d, th, [M, y, W - M, y + 170], solid=True)
+        d.text((M + 34, y + 30), "WhatsApp 744 646 732", font=font("Poppins-Bold.ttf", 38), fill=TEAL)
+        d.text((M + 34, y + 94), "Doctoralia · C/ Alhucemas 9, Málaga", font=font("Poppins-Regular.ttf", 32), fill=CUERPO)
+    elif t == "cierre":
+        y = rich_title(d, th, s["titulo"], top, 80)
+        if s.get("texto"):
+            y = paragraph(d, th.body, s["texto"], y + 24)
+        fb = font("Poppins-Bold.ttf", 38)
+        btn = "Reserva tu cita en la bio"
+        d.rounded_rectangle([M, y + 40, M + d.textlength(btn, font=fb) + 90, y + 132], radius=46, fill=NARANJA)
+        d.text((M + 45, y + 60), btn, font=fb, fill=BLANCO)
+        aviso(d, th, y + 170)
+    else:
+        raise SystemExit(f"tipo de slide desconocido: {t}")
+    if first:
+        logo(im, th, "esquina")
+    elif last:
+        logo(im, th, "centro")
+    else:
+        footer(d, th, i, n)
+    return im
+
+
 def render(spec_path):
     spec = json.load(open(spec_path, encoding="utf-8"))
     out = os.path.dirname(os.path.abspath(spec_path))
@@ -257,159 +416,34 @@ def render(spec_path):
     n = len(slides)
     files = []
     for i, s in enumerate(slides, 1):
-        t = s["tipo"]
-        first, last = i == 1, i == n
-        im = Image.new("RGBA", (W, H), th.bg + (255,))
-        decor(im, th, i, portada=(t == "portada"))
-        d = ImageDraw.Draw(im)
-        pill(d, eje, tema)
-        top = 300
-        if t == "portada":
-            y = rich_title(d, th, s["titulo"], 470, 104)
-            if s.get("subtitulo"):
-                paragraph(d, th.body, s["subtitulo"], y + 34, 38, maxw=W - 2 * M - 40)
-            swipe(d, th)
-        elif t == "lista":
-            y = rich_title(d, th, s["titulo"], top, 76) + 40
-            fr, fbb = font("Poppins-Regular.ttf", 33), font("Poppins-Bold.ttf", 33)
-            items = s["items"][:6]
-            gap = 18 if len(items) <= 4 else 12
-            for k, it in enumerate(items, 1):
-                lines = rich_lines(d, it, fr, fbb, W - 2 * M - 120)
-                hgt = 40 + len(lines) * 44
-                card(d, th, [M, y, W - M, y + hgt])
-                cy = y + hgt // 2
-                if s.get("numerada"):
-                    d.ellipse([M + 26, cy - 22, M + 70, cy + 22], fill=NARANJA)
-                    fn = font("Poppins-Bold.ttf", 24)
-                    d.text((M + 48 - d.textlength(str(k), font=fn) / 2, cy - 17), str(k), font=fn, fill=BLANCO)
-                else:
-                    d.rounded_rectangle([M + 32, cy - 14, M + 60, cy + 14], radius=8, fill=NARANJA)
-                yy = y + 20
-                for ln in lines:
-                    draw_rich(d, ln, M + 96, yy, fr, fbb, BLANCO if th.azul else CUERPO, BLANCO if th.azul else TEAL)
-                    yy += 44
-                y += hgt + gap
-            if s.get("aviso"):
-                aviso(d, th, y + 14)
-        elif t == "pasos":
-            y = rich_title(d, th, s["titulo"], top, 76) + 40
-            ft, fs = font("Poppins-Bold.ttf", 36), font("Poppins-Regular.ttf", 30)
-            for k, (pt, ps) in enumerate(s["pasos"][:4], 1):
-                lines = wrap(d, ps, fs, W - 2 * M - 160)
-                hgt = max(130, 74 + len(lines) * 40)
-                card(d, th, [M, y, W - M, y + hgt], solid=True)
-                d.ellipse([M + 28, y + 28, M + 104, y + 104], fill=TEAL)
-                d.text((M + 66 - d.textlength(str(k), font=ft) / 2, y + 40), str(k), font=ft, fill=BLANCO)
-                d.text((M + 130, y + 24), pt, font=ft, fill=TEAL)
-                yy = y + 74
-                for ln in lines:
-                    d.text((M + 130, yy), ln, font=fs, fill=CUERPO)
-                    yy += 40
-                y += hgt + 18
-        elif t == "tarjetas":
-            y = rich_title(d, th, s["titulo"], top, 76) + 40
-            items = s["tarjetas"][:4]
-            cw = (W - 2 * M - 26) // 2
-            ft, fs = font("Poppins-Bold.ttf", 34), font("Poppins-Regular.ttf", 28)
-            rows = [items[r:r + 2] for r in range(0, len(items), 2)]
-            for row in rows:
-                hs = []
-                for ct, cx in row:
-                    hs.append(20 + len(wrap(d, ct, ft, cw - 56)) * 44 + 12 + len(wrap(d, cx, fs, cw - 56)) * 38 + 30)
-                hgt = max(hs)
-                for c, (ct, cx) in enumerate(row):
-                    x0 = M + c * (cw + 26)
-                    card(d, th, [x0, y, x0 + cw, y + hgt], solid=True)
-                    col = TEAL if (rows.index(row) + c) % 2 == 0 else NARANJA
-                    d.rounded_rectangle([x0 + 28, y + 28, x0 + 70, y + 36], radius=4, fill=col)
-                    yy = y + 50
-                    for ln in wrap(d, ct, ft, cw - 56):
-                        d.text((x0 + 28, yy), ln, font=ft, fill=col)
-                        yy += 44
-                    yy += 8
-                    for ln in wrap(d, cx, fs, cw - 56):
-                        d.text((x0 + 28, yy), ln, font=fs, fill=CUERPO)
-                        yy += 38
-                y += hgt + 24
-            if s.get("nota"):
-                paragraph(d, th.body, s["nota"], y + 10, 32)
-        elif t == "mito":
-            y = rich_title(d, th, s.get("titulo", "¿Mito o realidad?"), top, 76) + 40
-            ftag = font("Poppins-Bold.ttf", 26)
-            for tag, txt, col in (("MITO", s["mito"], NARANJA), ("REALIDAD", s["realidad"], TEAL)):
-                if tag == "MITO":
-                    fr = fbb = font("Poppins-Bold.ttf", 36)
-                    txt = "«" + txt.strip("«»\"") + "»"
-                else:
-                    fr, fbb = font("Poppins-Regular.ttf", 32), font("Poppins-Bold.ttf", 32)
-                lh = 50 if tag == "MITO" else 44
-                lines = rich_lines(d, txt, fr, fbb, W - 2 * M - 90)
-                hgt = 96 + len(lines) * lh
-                card(d, th, [M, y, W - M, y + hgt], solid=True)
-                d.rounded_rectangle([M, y, M + 12, y + hgt], radius=6, fill=col)
-                d.text((M + 44, y + 28), tag, font=ftag, fill=col)
-                yy = y + 78
-                for ln in lines:
-                    draw_rich(d, ln, M + 44, yy, fr, fbb, TINTA if tag == "MITO" else CUERPO, TINTA)
-                    yy += lh
-                y += hgt + 26
-        elif t == "cita":
-            fq = font("Poppins-Bold.ttf", 220)
-            d.text((M - 10, 330), "«", font=fq, fill=NARANJA)
-            y = rich_title(d, th, s["cita"].strip("«»\"“” "), 590, 88, maxlines=4)
-            if s.get("autor"):
-                paragraph(d, th.muted, s["autor"], y + 24, 30)
-        elif t == "datos":
-            y = rich_title(d, th, s["titulo"], top, 76) + 40
-            filas = s["filas"][:6]
-            hgt = 50 + len(filas) * 112
-            card(d, th, [M, y, W - M, y + hgt], solid=True)
-            fl, fv = font("Poppins-Medium.ttf", 32), font("Poppins-Bold.ttf", 32)
-            yy = y + 36
-            for etapa, frac, etiqueta in filas:
-                d.text((M + 34, yy), etapa, font=fl, fill=CUERPO)
-                d.text((W - M - 34 - d.textlength(etiqueta, font=fv), yy), etiqueta, font=fv, fill=TEAL)
-                yy += 50
-                d.rounded_rectangle([M + 34, yy, W - M - 34, yy + 20], radius=10, fill=(0xDD, 0xE3, 0xE3))
-                d.rounded_rectangle([M + 34, yy, M + 34 + int((W - 2 * M - 68) * max(0.05, min(1, frac))), yy + 20],
-                                    radius=10, fill=TEAL)
-                yy += 62
-            if s.get("nota"):
-                paragraph(d, th.muted, s["nota"], y + hgt + 24, 26, italic=True)
-        elif t == "cta":
-            y = rich_title(d, th, s.get("titulo", "Guárdalo y *envíaselo* a quien lo necesite"), top, 80) + 40
-            fb = font("Poppins-Bold.ttf", 38)
-            btn = "Reserva tu cita en la bio"
-            d.rounded_rectangle([M, y, M + d.textlength(btn, font=fb) + 90, y + 92], radius=46, fill=NARANJA)
-            d.text((M + 45, y + 20), btn, font=fb, fill=BLANCO)
-            y += 130
-            card(d, th, [M, y, W - M, y + 170], solid=True)
-            d.text((M + 34, y + 30), "WhatsApp 744 646 732", font=font("Poppins-Bold.ttf", 38), fill=TEAL)
-            d.text((M + 34, y + 94), "Doctoralia · C/ Alhucemas 9, Málaga", font=font("Poppins-Regular.ttf", 32), fill=CUERPO)
-        elif t == "cierre":
-            y = rich_title(d, th, s["titulo"], top, 80)
-            if s.get("texto"):
-                y = paragraph(d, th.body, s["texto"], y + 24)
-            fb = font("Poppins-Bold.ttf", 38)
-            btn = "Reserva tu cita en la bio"
-            d.rounded_rectangle([M, y + 40, M + d.textlength(btn, font=fb) + 90, y + 132], radius=46, fill=NARANJA)
-            d.text((M + 45, y + 60), btn, font=fb, fill=BLANCO)
-            aviso(d, th, y + 170)
-        else:
-            raise SystemExit(f"tipo de slide desconocido: {t}")
-        if first:
-            logo(im, th, "esquina")
-        elif last:
-            logo(im, th, "centro")
-        else:
-            footer(d, th, i, n)
+        im = draw_slide(s, i, n, th, eje, tema)
         p = os.path.join(out, f"slide_{i}.jpg")
         im.convert("RGB").save(p, "JPEG", quality=92, optimize=True)
         files.append(p)
     print("slides:", len(files))
+    if not spec.get("reel"):  # carrusel azul: stories nativas 1080x1920 de portada y cierre
+        for k, idx in ((1, 1), (2, n)):
+            make_story(slides[idx - 1], idx, n, th, eje, tema, os.path.join(out, f"story_{k}.jpg"))
+        print("stories: 2")
     if spec.get("reel"):
         make_reel(files, th, out)
+
+
+def make_story(s, i, n, th, eje, tema, path, SH=1920):
+    """Story 1080x1920 nativa: círculos de fondo a sangre en todo el alto y la slide centrada
+    (sin botón DESLIZA), dentro de la zona segura de Instagram."""
+    global H
+    off = (SH - H) // 2
+    canvas = Image.new("RGBA", (W, SH), th.bg + (255,))
+    h0, H = H, SH
+    try:
+        decor(canvas, th, i)  # solo círculos de esquina, a sangre
+    finally:
+        H = h0
+    base = canvas.crop((0, off, W, off + H))
+    im = draw_slide(s, i, n, th, eje, tema, base=base, story=True)
+    canvas.paste(im, (0, off))
+    canvas.convert("RGB").save(path, "JPEG", quality=92, optimize=True)
 
 
 def ffmpeg_bin():
