@@ -422,20 +422,21 @@ def render(spec_path):
         im.convert("RGB").save(p, "JPEG", quality=92, optimize=True)
         files.append(p)
     print("slides:", len(files))
-    # stories nativas 1080x1920, en orden de publicación:
-    #   azul:  story_1 portada · story_2 idea clave (la cita o, si no hay, la slide 2) · story_3 cierre
-    #   crema: story_1 portada · story_2 "Lo que sí puedes hacer hoy" (penúltima)
-    if not spec.get("reel"):
-        idea = next((k for k, x in enumerate(slides, 1) if x["tipo"] == "cita" and 1 < k < n), 2)
-        elegidas = (1, idea, n)
-    else:
-        elegidas = (1, n - 1)
+    # stories: cada carrusel completo en 2 stories de vídeo 1080x1920 (≈6 s por slide, con fundidos)
+    #   story_1.mp4 = primera mitad (portada…) · story_2.mp4 = segunda mitad (…cierre)
     for f in os.listdir(out):
-        if re.match(r"story_\d+\.jpg$", f):
+        if re.match(r"_?story_\d+\.(jpg|mp4)$", f):
             os.remove(os.path.join(out, f))
-    for k, idx in enumerate(elegidas, 1):
-        make_story(slides[idx - 1], idx, n, th, eje, tema, os.path.join(out, f"story_{k}.jpg"))
-    print("stories:", len(elegidas))
+    frames = []
+    for idx, sl in enumerate(slides, 1):
+        fp = os.path.join(out, f"_story_{idx}.jpg")
+        make_story(sl, idx, n, th, eje, tema, fp)
+        frames.append(fp)
+    mitad = (n + 1) // 2
+    for k, parte in enumerate((frames[:mitad], frames[mitad:]), 1):
+        make_reel(parte, th, out, dur=6.0, name=f"story_{k}.mp4")
+    for fp in frames:
+        os.remove(fp)
     if spec.get("reel"):
         make_reel(files, th, out)
 
@@ -469,14 +470,15 @@ def ffmpeg_bin():
     return imageio_ffmpeg.get_ffmpeg_exe()
 
 
-def make_reel(files, th, out, dur=5.0, fade=0.5, fps=30):
+def make_reel(files, th, out, dur=5.0, fade=0.5, fps=30, name="reel.mp4"):
     """Reel 1080x1920: cada slide con zoom suave (Ken Burns) y fundido entre escenas. Sin audio."""
     ff = ffmpeg_bin()
     frames = []
     for k, f in enumerate(files, 1):
         c = Image.new("RGB", (1080, 1920), th.bg)
-        c.paste(Image.open(f), (0, (1920 - H) // 2))
-        p = os.path.join(out, f"_reel_{k}.png")
+        src = Image.open(f)
+        c.paste(src, (0, (1920 - src.height) // 2))
+        p = os.path.join(out, f"_reel_{name}_{k}.png")
         c.save(p)
         frames.append(p)
     n = len(frames)
@@ -497,14 +499,14 @@ def make_reel(files, th, out, dur=5.0, fade=0.5, fps=30):
         off = k * (dur - fade)
         parts.append(f"[{last}][v{k}]xfade=transition=fade:duration={fade}:offset={off:.2f}[x{k}]")
         last = f"x{k}"
-    mp4 = os.path.join(out, "reel.mp4")
+    mp4 = os.path.join(out, name)
     args += ["-filter_complex", ";".join(parts), "-map", f"[{last}]", "-r", str(fps),
              "-c:v", "libx264", "-pix_fmt", "yuv420p", "-an", "-movflags", "+faststart", mp4]
     subprocess.run(args, check=True)
     for p in frames:
         os.remove(p)
     total = n * dur - (n - 1) * fade
-    print("reel:", mp4, f"{total:.1f}s")
+    print(name.split(".")[0] + ":", mp4, f"{total:.1f}s")
 
 
 if __name__ == "__main__":

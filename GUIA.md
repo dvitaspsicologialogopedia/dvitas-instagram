@@ -8,10 +8,10 @@ Contenido que se **guarde, se comparta y genere conversación**, y que lleve a l
 ## Ritmo
 | Día | Feed | Stories | Reel |
 |---|---|---|---|
-| Todos los días | Carrusel A (azul, eje del día) 13:30 + Carrusel B (crema, actualidad) 18:00 | 3 del A + 2 del B | Del B, 20:30 |
+| Todos los días | Carrusel A (azul, eje del día) 13:30 + Carrusel B (crema, actualidad) 18:00 | 2 del A + 2 del B (vídeo, carrusel completo) | Del B, 20:30 |
 
 - Carruseles: Instagram, Facebook, TikTok (fotos) y Google Business (publicación con la primera imagen).
-- Stories automáticas (5 al día, 1080×1920 nativas, a sangre, sin botón DESLIZA ni número de página; las genera `render.py`): azul `story_1` portada 13:35 · `story_2` idea clave (la cita) 16:00 · `story_3` cierre 19:00; crema `story_1` portada 18:05 · `story_2` «Lo que sí puedes hacer hoy» 21:00. Nunca subir `slide_*.jpg` como story. Las 1–2 interactivas (encuesta, caja de preguntas) las hace Estefanía a mano con el guion de las 9:00.
+- Stories automáticas (4 al día, en vídeo 1080×1920 a pantalla completa, sin botón DESLIZA ni número de página; las genera `render.py`): cada carrusel completo se publica en 2 stories de vídeo de ≈17 s (≈6 s por slide, con fundidos): `story_1.mp4` (primera mitad, desde la portada) y `story_2.mp4` (segunda mitad, hasta el cierre). Azul: 13:35 y 19:00. Crema: 18:05 y 21:00. Nunca subir `slide_*.jpg` como story. Las encuestas y cajas de preguntas no se pueden programar desde Metricool: van en el guion de las 9:00 por si Estefanía quiere añadirlas.
 - Reels (del crema): Instagram, TikTok y Facebook Reel. YouTube aún no está conectado.
 
 ## Música de los Reels
