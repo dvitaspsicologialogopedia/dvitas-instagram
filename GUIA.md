@@ -8,10 +8,10 @@ Contenido que se **guarde, se comparta y genere conversación**, y que lleve a l
 ## Ritmo
 | Día | Feed | Stories | Reel |
 |---|---|---|---|
-| Todos los días | Carrusel A (azul, eje del día) 13:30 + Carrusel B (crema, actualidad) 18:00 | Del A | Del B, 20:30 |
+| Todos los días | Carrusel A (azul, eje del día) 13:30 + Carrusel B (crema, actualidad) 18:00 | 3 del A + 2 del B | Del B, 20:30 |
 
 - Carruseles: Instagram, Facebook, TikTok (fotos) y Google Business (publicación con la primera imagen).
-- Stories: portada y CTA del carrusel **azul** (dos stories, 13:35 y 19:00), siempre con `story_1.jpg` y `story_2.jpg` (1080×1920 nativas, a sangre y sin botón DESLIZA, que `render.py` genera solo en el azul). Nunca subir `slide_*.jpg` como story: se ven recortadas. Los crema no van a stories.
+- Stories automáticas (5 al día, 1080×1920 nativas, a sangre, sin botón DESLIZA ni número de página; las genera `render.py`): azul `story_1` portada 13:35 · `story_2` idea clave (la cita) 16:00 · `story_3` cierre 19:00; crema `story_1` portada 18:05 · `story_2` «Lo que sí puedes hacer hoy» 21:00. Nunca subir `slide_*.jpg` como story. Las 1–2 interactivas (encuesta, caja de preguntas) las hace Estefanía a mano con el guion de las 9:00.
 - Reels (del crema): Instagram, TikTok y Facebook Reel. YouTube aún no está conectado.
 
 ## Música de los Reels

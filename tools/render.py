@@ -113,14 +113,15 @@ def pill(d, eje, tema):
     d.text((M + pad, M + 46), tema, font=ft, fill=mix)
 
 
-def footer(d, th, i, n):
+def footer(d, th, i, n, num=True):
     y = H - 78
     fb, fs = font("Poppins-Bold.ttf", 26), font("Poppins-Regular.ttf", 24)
     d.text((M, y), "DVITAS", font=fb, fill=th.accent)
     mid = "Psicología y Logopedia · Málaga"
     d.text(((W - d.textlength(mid, font=fs)) / 2, y + 2), mid, font=fs, fill=th.muted)
-    num = f"{i}/{n}"
-    d.text((W - M - d.textlength(num, font=fb), y), num, font=fb, fill=th.accent)
+    if num:
+        num = f"{i}/{n}"
+        d.text((W - M - d.textlength(num, font=fb), y), num, font=fb, fill=th.accent)
 
 
 def swipe(d, th):
@@ -403,7 +404,7 @@ def draw_slide(s, i, n, th, eje, tema, base=None, story=False):
     elif last:
         logo(im, th, "centro")
     else:
-        footer(d, th, i, n)
+        footer(d, th, i, n, num=not story)
     return im
 
 
@@ -421,10 +422,20 @@ def render(spec_path):
         im.convert("RGB").save(p, "JPEG", quality=92, optimize=True)
         files.append(p)
     print("slides:", len(files))
-    if not spec.get("reel"):  # carrusel azul: stories nativas 1080x1920 de portada y cierre
-        for k, idx in ((1, 1), (2, n)):
-            make_story(slides[idx - 1], idx, n, th, eje, tema, os.path.join(out, f"story_{k}.jpg"))
-        print("stories: 2")
+    # stories nativas 1080x1920, en orden de publicación:
+    #   azul:  story_1 portada · story_2 idea clave (la cita o, si no hay, la slide 2) · story_3 cierre
+    #   crema: story_1 portada · story_2 "Lo que sí puedes hacer hoy" (penúltima)
+    if not spec.get("reel"):
+        idea = next((k for k, x in enumerate(slides, 1) if x["tipo"] == "cita" and 1 < k < n), 2)
+        elegidas = (1, idea, n)
+    else:
+        elegidas = (1, n - 1)
+    for f in os.listdir(out):
+        if re.match(r"story_\d+\.jpg$", f):
+            os.remove(os.path.join(out, f))
+    for k, idx in enumerate(elegidas, 1):
+        make_story(slides[idx - 1], idx, n, th, eje, tema, os.path.join(out, f"story_{k}.jpg"))
+    print("stories:", len(elegidas))
     if spec.get("reel"):
         make_reel(files, th, out)
 
