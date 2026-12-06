@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "PSICOLOGÍA DE ADULTOS", "tema": "ANSIEDAD", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿El corazón se acelera *sin motivo?*", "subtitulo": "Cuando la ansiedad habla a través del cuerpo."},
+  {"tipo": "cita", "cita": "La ansiedad no está solo en la cabeza: *el cuerpo también la siente*"},
+  {"tipo": "lista", "titulo": "Señales físicas que *se repiten*", "numerada": true, "items": ["**Palpitaciones** o pecho apretado", "Sensación de **falta de aire**", "**Nudo** en el estómago o la garganta", "**Tensión** en cuello y mandíbula", "**Cansancio** aunque hayas dormido"], "aviso": true},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si es ansiedad, es que me lo estoy inventando.", "realidad": "Los síntomas son **reales**: es tu sistema de alarma **activado de más**. Descartar causas médicas y tratarla ayuda."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Respira lento", "Suelta el aire más despacio de lo que lo coges."], ["Nómbralo", "«Es mi alarma, no un peligro real»."], ["Muévete", "Un paseo corto baja la activación."], ["Consulta", "Si se repite, habla con un profesional."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

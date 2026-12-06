@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "MENOPAUSIA", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Menopausia: la mente *también lo nota*", "subtitulo": "La Psicología pide más atención a la salud de las mujeres."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["El **COP Madrid** reclama más atención a la menopausia", "Los síntomas psicológicos pueden afectar **hasta al 50 %**", "Solo el **16 %** de las mujeres con síntomas recibe tratamiento"]},
+  {"tipo": "cita", "cita": "La menopausia no es una enfermedad, *pero su malestar merece atención*"},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Irritabilidad", "Cambios de humor más bruscos"], ["Insomnio", "Dormir peor y descansar menos"], ["Niebla mental", "Cuesta concentrarse o recordar"], ["Ánimo", "Más tristeza o ansiedad"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Ponle nombre", "Anota qué sientes y cuándo aparece."], ["Habla de ello", "Con tu pareja, tu familia o tu médico."], ["Pide ayuda", "Ginecología y Psicología pueden trabajar juntas."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
