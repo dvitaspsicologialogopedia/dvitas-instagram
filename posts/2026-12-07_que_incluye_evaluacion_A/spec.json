@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "EVALUACIÓN NEUROPSICOLÓGICA", "tema": "QUÉ INCLUYE", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Qué le hacen en una *evaluación?*", "subtitulo": "Lo que dice la evidencia, paso a paso."},
+  {"tipo": "cita", "cita": "No es un examen: *es un mapa de cómo aprende*"},
+  {"tipo": "tarjetas", "titulo": "Qué se *valora*", "tarjetas": [["Atención", "Mantenerla y repartirla"], ["Memoria", "Retener y recuperar"], ["Lenguaje", "Comprender y expresarse"], ["Funciones ejecutivas", "Planificar y organizarse"]]},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Le harán un test y saldrá un número.", "realidad": "Se combinan **entrevista, pruebas y observación** para entender su **perfil completo**, fortalezas incluidas."},
+  {"tipo": "lista", "titulo": "Cómo es el *proceso*", "numerada": true, "items": ["**Entrevista** con la familia", "**Pruebas** en varias sesiones, como un juego", "**Cuestionarios** para casa y colegio", "**Informe** y sesión de **devolución**"]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Anota lo que ves", "Qué le cuesta, desde cuándo y dónde."], ["Reúne informes", "Notas, pediatra y otros apoyos."], ["Explícaselo fácil", "«Vamos a ver cómo aprendes mejor»."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "ESTAFAS", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Por qué *caemos* en las estafas?", "subtitulo": "La Psicología explica cómo nos engañan."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["La **APA** analiza por qué caemos en los fraudes", "En EE. UU., **casi 4 de cada 10** adultos dicen haber sufrido una estafa", "No hay un **perfil único** de víctima"]},
+  {"tipo": "tarjetas", "titulo": "Qué *aprovechan*", "tarjetas": [["Prisa", "Mensajes que exigen respuesta ya"], ["Confianza", "Damos por cierto lo que recibimos"], ["Miedo o ilusión", "Amenazas o ganancias rápidas"], ["Datos personales", "Lo que compartimos en redes"]]},
+  {"tipo": "cita", "cita": "Caer en una estafa no es ser tonto: *es ser humano*"},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Para", "Si te meten prisa, tómate tu tiempo."], ["Verifica", "Llama tú al canal oficial, no al que te dan."], ["Cuida tus datos", "Comparte menos en redes."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
