@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "PSICOLOGÍA INFANTIL", "tema": "CELOS ENTRE HERMANOS", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Se pelean por *todo* tus hijos?", "subtitulo": "Celos entre hermanos: qué es normal y qué ayuda."},
+  {"tipo": "cita", "cita": "No quiere ser el favorito: *quiere saber que tiene su sitio*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Para evitar celos, hay que darles a todos exactamente lo mismo.", "realidad": "Cada hijo necesita **cosas distintas**. Lo que calma es sentirse **visto**, no contar regalos."},
+  {"tipo": "lista", "titulo": "Señales que merecen una *consulta*", "numerada": true, "items": ["Agresiones **frecuentes** o que hacen daño", "**Regresiones** que no pasan (pis, habla de bebé)", "Tristeza o enfado **casi a diario**", "Afecta al **sueño o al colegio**"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Ratito a solas", "10 minutos al día con cada hijo."], ["Nombra la emoción", "«Te enfada que le haga caso a tu hermano»."], ["No compares", "Ni para bien ni para mal."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

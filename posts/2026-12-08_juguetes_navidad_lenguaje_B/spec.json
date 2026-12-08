@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "JUGUETES Y LENGUAJE", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "El mejor regalo *no tiene pantalla*", "subtitulo": "Lo que recomiendan los pediatras para estas fiestas."},
+  {"tipo": "cita", "cita": "Ninguna app puede reemplazar *las relaciones que se forman jugando*"},
+  {"tipo": "tarjetas", "titulo": "Juguetes que *hacen hablar*", "tarjetas": [["Bloques y construcciones", "Planear, contar, pedir"], ["Cocinitas y muñecos", "Juego simbólico"], ["Cuentos y láminas", "Vocabulario nuevo"], ["Juegos de mesa", "Turnos y normas"]]},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si el juguete es «educativo» y tiene app, aprenderá más.", "realidad": "La Academia Americana de Pediatría avisa: muchas de esas **promesas no tienen fundamento**. Lo que más suma es **jugar con un adulto**."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Elige simple", "Que invite a imaginar, no que haga todo solo."], ["Juega con él", "Narra, pregunta, espera su respuesta."], ["Pantallas, acompañadas", "Y evítalas antes de los 18-24 meses."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
