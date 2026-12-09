@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "SALUD MENTAL Y TRABAJO", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Tu trabajo *te quita la calma?*", "subtitulo": "Lo que recomienda la OMS."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["La OMS calcula que **1 de cada 6** adultos en edad de trabajar tuvo un trastorno mental en 2023", "Depresión y ansiedad: unos **12.000 millones de días** de trabajo perdidos al año", "Pide **actuar sobre la organización**, no solo sobre la persona"]},
+  {"tipo": "tarjetas", "titulo": "Riesgos que *señala la OMS*", "tarjetas": [["Carga excesiva", "Falta de personal, horarios largos"], ["Poco control", "Escaso margen sobre tus tareas"], ["Poco apoyo", "Supervisión autoritaria"], ["Acoso", "Discriminación, inseguridad"]]},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "El estrés laboral se arregla con más resiliencia.", "realidad": "La OMS insiste: la prevención **no debe limitarse** a tus capacidades. Hay que cambiar **las condiciones de trabajo**."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Ponle nombre", "¿Carga, horario o trato?"], ["Pide ajustes", "Horario flexible, tareas, permiso para consultas."], ["Cuida tus pausas", "Movimiento y descanso real."], ["Pide ayuda", "Si el malestar dura semanas, consulta."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

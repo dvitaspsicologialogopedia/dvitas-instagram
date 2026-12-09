@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "LOGOPEDIA DE ADULTOS", "tema": "REHABILITACIÓN COGNITIVA", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Tras el ictus *lo olvida todo?*", "subtitulo": "La rehabilitación cognitiva puede ayudar."},
+  {"tipo": "cita", "cita": "El cerebro adulto *conserva capacidad de reaprender*"},
+  {"tipo": "tarjetas", "titulo": "Qué se *entrena*", "tarjetas": [["Atención", "Mantener el foco"], ["Memoria", "Citas, recados, nombres"], ["Funciones ejecutivas", "Planificar y organizar"], ["Lenguaje", "Encontrar las palabras"]]},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si ya han pasado meses, ya no se puede mejorar.", "realidad": "La mejora suele ser mayor al principio, pero **la rehabilitación también ayuda después**: con estrategias se gana **autonomía**."},
+  {"tipo": "lista", "titulo": "Señales tras un ictus o un *golpe en la cabeza*", "numerada": true, "items": ["Olvida **conversaciones recientes**", "Le cuesta **concentrarse** en una tarea", "Se pierde en los **pasos** de un trámite", "Se **agota mentalmente** enseguida", "No le salen **las palabras**"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Agenda y alarmas", "Que la memoria no lo cargue todo."], ["Una tarea cada vez", "Sin ruido ni prisas."], ["Pausas", "La fatiga mental es real."], ["Pide una valoración", "Es el punto de partida del plan."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
