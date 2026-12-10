@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "MITOS VS REALIDAD", "tema": "RUTINAS EN VACACIONES", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿En Navidad *adiós a las rutinas*?", "subtitulo": "Mito de la semana: vacaciones sin caos ni rigidez."},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "En vacaciones las rutinas no importan: ya se recuperarán en enero.", "realidad": "Un **esqueleto de rutina** (sueño, comidas, calma) ayuda a que disfruten más y a que **la vuelta al cole** cueste menos."},
+  {"tipo": "cita", "cita": "Flexibles en el horario, *firmes en lo esencial*"},
+  {"tipo": "lista", "titulo": "Señales de que *necesita más estructura*", "numerada": true, "items": ["Más **rabietas** al final del día", "Le cuesta **dormirse** o se despierta más", "Está **irritable** tras muchas visitas", "Pide **pantalla** a todas horas"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Ancla el sueño", "Acuesta y levanta a horas parecidas, con margen."], ["Anticipa el día", "Cuéntale por la mañana qué toca y con quién."], ["Reserva un rato tranquilo", "Juego libre o cuento lejos del ruido."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

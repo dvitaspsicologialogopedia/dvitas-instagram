@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "DUELO POR UN AMIGO", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Perder a un amigo *también es duelo*", "subtitulo": "Un dolor que a menudo no se reconoce."},
+  {"tipo": "lista", "titulo": "Qué *ha pasado*", "items": ["Infocop repasa estudios sobre la **muerte de un amigo cercano**", "Un estudio australiano siguió a **26.515 personas** durante 14 años", "Hubo efectos en salud física y mental **hasta 4 años** después"]},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "«Solo era un amigo, no es para tanto».", "realidad": "Puede doler **tanto como perder a un familiar**. Sentirse sin permiso para estar mal **aísla más**."},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Duelo no reconocido", "Hay menos apoyo y menos espacio para hablarlo"], ["Más riesgo", "Si falta apoyo, el duelo puede alargarse"], ["Adolescentes", "Pueden vivirlo de forma intensa y duradera"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes *hacer*", "pasos": [["Ponle nombre", "Lo que sientes es duelo, y es legítimo."], ["Comparte recuerdos", "Habla de esa amistad con quien la conoció."], ["Cuida lo básico", "Sueño, comidas y rutinas sencillas."], ["Pide ayuda", "Si pasan los meses y no mejora, consulta."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
