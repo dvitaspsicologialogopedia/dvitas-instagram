@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "APRENDER Y MEMORIA", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Aprender algo nuevo *cuida tu cerebro*", "subtitulo": "Lo que dice la psicología sobre envejecer aprendiendo."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["La APA revisa cómo **aprender protege** el cerebro al envejecer", "En un estudio, personas de **58 a 86 años** aprendieron 3 habilidades nuevas", "Tras 3 meses mejoraron en **memoria y atención**"]},
+  {"tipo": "cita", "cita": "Nunca es tarde *para aprender*"},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Habilidades reales", "Más útiles que los juegos de memoria"], ["Equivocarse ayuda", "El error forma parte del aprendizaje"], ["Con otras personas", "Reduce la soledad"], ["Creer que puedes", "«Ya soy mayor» frena"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Elige algo nuevo", "Un idioma, dibujo o el móvil."], ["Hazlo acompañado", "Un curso, un nieto, un grupo."], ["Suma hábitos", "Moverse, comer bien y dormir."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

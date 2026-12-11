@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "TRASTORNOS DEL SUEÑO", "tema": "LE CUESTA DORMIRSE", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Tarda *una hora* en dormirse?", "subtitulo": "3 señales de que no es solo «no tiene sueño»."},
+  {"tipo": "cita", "cita": "El sueño no se fuerza: *se prepara*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si lo acostamos más pronto, se dormirá antes.", "realidad": "Acostarle **sin sueño** suele alargar la espera. Ayuda más un **horario estable** y una rutina tranquila."},
+  {"tipo": "lista", "titulo": "3 señales para *consultar*", "numerada": true, "items": ["Tarda **más de 30 minutos** casi cada noche", "Lo vive con **miedo o angustia** al acostarse", "Por el día está **cansado o irritable**"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Pantallas fuera", "Apágalas una hora antes de dormir."], ["Misma rutina", "Baño, pijama, cuento: siempre en el mismo orden."], ["Luz baja y calma", "Habitación oscura, fresca y sin prisas."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
