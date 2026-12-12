@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "PAREJAS", "tema": "DISCUTIR SIN HERIR", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Discutís para *ganar* o para entenderos?", "subtitulo": "Cómo discutir sin haceros daño."},
+  {"tipo": "cita", "cita": "Discutir no rompe una pareja: *lo que rompe es cómo*"},
+  {"tipo": "lista", "titulo": "4 señales de que la discusión *hace daño*", "numerada": true, "items": ["**Criticar a la persona**, no lo que pasó", "**Desprecio**: ironía, burla, ojos en blanco", "**Defenderse siempre**: «y tú más»", "**Cerrarse** y dejar de hablar días"], "aviso": true},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Las parejas sanas no discuten.", "realidad": "Todas las parejas discuten. Lo que marca la diferencia es **cómo** lo hacen y si **saben reparar** después."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Empieza suave", "«Me siento… cuando… ¿podemos…?»"], ["Una cosa cada vez", "Sin sacar la lista de agravios."], ["Pausa de 20 minutos", "Si sube el tono, parad y volved después."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a tu pareja"}
+ ]}

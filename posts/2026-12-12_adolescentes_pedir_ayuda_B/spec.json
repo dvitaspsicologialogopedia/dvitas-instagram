@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "ADOLESCENTES Y AYUDA", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "La mitad *no pide ayuda* cuando la necesita", "subtitulo": "Adolescentes y salud mental, según UNICEF."},
+  {"tipo": "datos", "titulo": "Qué ha *pasado*", "filas": [["Problema de salud mental", 0.188, "18,8 %"], ["No se lo contó a nadie", 0.396, "39,6 %"], ["No pidió ayuda", 0.53, "53 %"]], "nota": "12 a 16 años. Las dos últimas cifras, sobre quienes tuvieron un problema. Fuente: UNICEF España, vía El Debate (10/12/2026)."},
+  {"tipo": "cita", "cita": "Que no lo cuente *no significa que no lo necesite*"},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Muchos lo callan", "Casi 4 de cada 10 no lo cuentan."], ["Tu reacción cuenta", "Marca si volverán a pedir ayuda."], ["Otro adulto sirve", "Un tío, un abuelo, un profesor."], ["Si dura, consulta", "Si le afecta en su día a día."]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Habla de lado", "En el coche o cocinando, sin interrogatorios."], ["Pregunta concreto", "«¿Hay algo que te esté costando más?»"], ["Respeta sus tiempos", "Un «no» hoy no es un «no» para siempre."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien tenga un adolescente en casa"}
+ ]}
