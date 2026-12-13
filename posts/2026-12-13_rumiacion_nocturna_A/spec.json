@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "PSICOLOGÍA DE ADULTOS", "tema": "RUMIACIÓN E INSOMNIO", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Le das *vueltas a todo* en la cama?", "subtitulo": "Rumiación e insomnio: cómo salir del bucle."},
+  {"tipo": "cita", "cita": "Pensar más *no siempre* es resolver más"},
+  {"tipo": "lista", "titulo": "5 señales de que la rumiación *te quita el sueño*", "numerada": true, "items": ["Repasas el día **una y otra vez**", "Te anticipas a **lo que puede salir mal**", "Tardas **más de 30 minutos** en dormirte", "Te despiertas y **vuelve el bucle**", "Por la mañana, **cansancio e irritabilidad**"], "aviso": true},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si lo pienso bien antes de dormir, lo resuelvo.", "realidad": "De noche todo **parece más grave**. Rumiar no resuelve: **mantiene la activación** y aleja el sueño."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Escríbelo antes de cenar", "Cada preocupación, con un primer paso."], ["Si no duermes, levántate", "Unos 20 minutos después, algo tranquilo con luz tenue."], ["Vuelve al cuerpo", "Respiración lenta y atención a lo que sientes."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien le cueste dormir"}
+ ]}

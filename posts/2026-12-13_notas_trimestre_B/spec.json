@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "NOTAS DEL TRIMESTRE", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Llegan las notas: *¿qué le decimos?*", "subtitulo": "Cómo hablar del primer trimestre sin dramas."},
+  {"tipo": "cita", "cita": "Una nota *es un dato*, no un juicio sobre tu hijo"},
+  {"tipo": "tarjetas", "titulo": "Qué puede haber *detrás*", "tarjetas": [["Atención", "Le cuesta concentrarse o terminar."], ["Ver y oír bien", "Una revisión descarta mucho."], ["Ánimo", "Autoestima baja o tristeza."], ["Cambios en casa", "Una separación, una mudanza."]]},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si suspende, es que no se esfuerza.", "realidad": "A veces hay **atención, lenguaje o emociones** detrás. Por eso conviene **entender antes de castigar**."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Empieza por lo bueno", "Algo que haya ido bien, aunque sea pequeño."], ["Pregunta, no interrogues", "«¿Qué te ha costado más?»"], ["Habla con el tutor", "Coordinaos para el segundo trimestre."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien tenga hijos en el cole"}
+ ]}
