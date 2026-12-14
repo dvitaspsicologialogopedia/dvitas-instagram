@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "ESTRÉS Y GASTOS", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Los gastos de Navidad *te quitan el sueño?*", "subtitulo": "Lo que recomienda la psicología."},
+  {"tipo": "cita", "cita": "Las fiestas son *relaciones*, no un ticket de compra"},
+  {"tipo": "tarjetas", "titulo": "Qué *nos presiona*", "tarjetas": [["Regalos", "Querer llegar a todo."], ["Comparaciones", "Lo que hacen los demás."], ["Compras impulsivas", "Ofertas y prisas."], ["Evitar mirar", "Posponer las cuentas."]]},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si no gasto, no estoy dando lo suficiente.", "realidad": "Lo que más cuida son **el tiempo y el apoyo** de los tuyos, **no el precio** de los regalos."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Pon un límite", "Decide cuánto y en qué antes de comprar."], ["Una decisión cada vez", "Evita la sensación de desborde."], ["Habla de ello", "Con alguien de confianza o un profesional."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

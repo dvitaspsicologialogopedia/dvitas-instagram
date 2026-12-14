@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "EVALUACIÓN NEUROPSICOLÓGICA", "tema": "DISLEXIA", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Leer le cuesta *más que a otros?*", "subtitulo": "Dislexia: lo que dice la evidencia."},
+  {"tipo": "cita", "cita": "No es pereza ni falta de inteligencia: *su cerebro lee de otra manera*"},
+  {"tipo": "lista", "titulo": "Señales que merecen una *valoración*", "numerada": true, "items": ["Lee **despacio y con mucho esfuerzo**", "**Se salta o cambia** letras y palabras", "Le cuesta **asociar letras y sonidos**", "Muchas **faltas de ortografía** que se repiten", "Entiende mejor **si se lo leen**"], "aviso": true},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Ya se le pasará con el tiempo.", "realidad": "La dislexia **no desaparece sola**, pero con **detección temprana** y apoyo adecuado puede **leer y aprender mejor**."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Leed juntos", "Un rato corto y sin presión."], ["Habla con el tutor", "Compartid lo que veis en casa y en clase."], ["Valora su esfuerzo", "Que no se sienta torpe."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
