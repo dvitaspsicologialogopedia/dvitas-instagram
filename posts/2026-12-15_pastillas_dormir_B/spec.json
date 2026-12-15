@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "PASTILLAS Y SUEÑO", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Somníferos y ansiolíticos: *más que nunca*", "subtitulo": "Los datos de España: EDADES 2026."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["El **13,3 %** tomó hipnosedantes en el último año", "Es el **máximo** de la serie histórica", "**Mujeres: 16,6 %**. Hombres: 10,1 %", "El **6,9 %** los toma a diario o casi"]},
+  {"tipo": "cita", "cita": "No mires solo la pastilla: *mira qué te quita el sueño*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si ya duermo bien, puedo dejarlas de golpe.", "realidad": "**No las dejes por tu cuenta.** Cualquier cambio se hace **con tu médico** y, muchas veces, poco a poco."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Revisa", "Pregunta a tu médico si aún las necesitas."], ["No compartas", "Ni tomes las que le recetaron a otra persona."], ["Busca la causa", "La terapia psicológica también es una opción."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "PSICOLOGÍA INFANTIL", "tema": "MIEDOS EN NAVIDAD", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Llora al ver a *Papá Noel*?", "subtitulo": "O a los Reyes: por qué pasa y qué ayuda."},
+  {"tipo": "cita", "cita": "No te está estropeando la foto: *te está pidiendo ayuda*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si lo siento en su regazo un momento, se le pasa el miedo.", "realidad": "Forzarlo puede **aumentar el miedo**. Acercarse **a su ritmo** y contigo al lado ayuda más."},
+  {"tipo": "lista", "titulo": "Señales que merecen una *consulta*", "numerada": true, "items": ["El miedo es **muy intenso** y no baja con tu apoyo", "**Evita** planes o lugares por si aparece", "Afecta al **sueño** o al día a día", "Dura **meses** o va a más"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Anticipa", "Cuéntale qué verá y cuánto durará."], ["Dale opciones", "Saludar de lejos o dejar la carta en el buzón."], ["Valida", "«Te asusta. Estoy aquí contigo»."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
