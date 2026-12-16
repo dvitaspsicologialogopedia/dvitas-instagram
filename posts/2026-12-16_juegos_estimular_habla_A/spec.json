@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "LOGOPEDIA INFANTIL", "tema": "JUGAR A HABLAR", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Le dices mucho *«repite conmigo»*?", "subtitulo": "Hay una forma más natural de ayudarle a hablar."},
+  {"tipo": "cita", "cita": "No necesita un examen: *necesita conversación*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si lo dice mal, tiene que repetirlo hasta que le salga.", "realidad": "Suele ayudar más **devolverle la frase bien dicha**: «¡Aba!» · «Sí, **agua**. ¿Quieres agua?»"},
+  {"tipo": "pasos", "titulo": "Tres juegos *sin comprar nada*", "pasos": [["Villancico con hueco", "Para antes del final y espera a que lo complete."], ["La bolsa misteriosa", "Toca un objeto y descríbelo: frío, suave, redondo…"], ["Veo, veo", "Sin letras: «una cosita de color rojo»."]]},
+  {"tipo": "lista", "titulo": "Señales que merecen una *consulta*", "numerada": true, "items": ["A los **2 años** no junta dos palabras", "A los **3** casi nadie fuera de casa le entiende", "Parece **no comprender** lo que le dices", "Se **frustra** a menudo al intentar hablar"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Espera", "Cuenta hasta cinco antes de responder por él."], ["Amplía", "«Coche». «Sí, un coche rojo»."], ["Comenta", "Cambia alguna pregunta por un comentario."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

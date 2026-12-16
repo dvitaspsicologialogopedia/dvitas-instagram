@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "IA Y ESTUDIO", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿La IA *le ayuda* o estudia por él?", "subtitulo": "El 86 % de los adolescentes encuestados ya la usa."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["El **86 %** la usa para estudiar, hacer tareas o resolver dudas", "El **58 %** cree que, en su ocio, puede restar tiempo a otras cosas", "El **76 %** ve útil combinar juego, recursos prácticos e IA"]},
+  {"tipo": "cita", "cita": "La pregunta no es si la usa, *sino para qué*"},
+  {"tipo": "lista", "titulo": "Qué *significa*", "items": ["**Le ayuda** si le explica una duda", "**Le ayuda** si le hace preguntas para repasar", "**Lo sustituye** si copia sin pensar", "Para aprender hace falta **su esfuerzo**"]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Primero, su intento", "Cinco minutos a solas con el ejercicio."], ["Después, la IA", "«Dame una pista», no «dame la respuesta»."], ["Al final, sin pantalla", "Que te lo explique con sus palabras."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
