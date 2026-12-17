@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "ENVEJECER BIEN", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿*Cosas de la edad* o algo más?", "subtitulo": "La OMS Europa pide detectar antes los cambios."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["**53 países** de la OMS Europa aprueban un plan para envejecer mejor", "Pide **detectar pronto** los problemas cognitivos y de salud mental", "**1 de cada 10** mayores en Europa dice sentirse solo"]},
+  {"tipo": "cita", "cita": "La edad explica algunas cosas, *pero no todas*"},
+  {"tipo": "lista", "titulo": "Cambios que merecen una *consulta*", "numerada": true, "items": ["**Repite** lo mismo en poco rato", "Se **desorienta** en sitios conocidos", "Se lía con el **dinero** o la **medicación**", "Está más **apagado** o se aísla"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Observa sin examinar", "¿Qué ha cambiado respecto a antes?"], ["Pregunta con cariño", "«¿Cómo te estás notando?»"], ["Pide una valoración", "Empieza por su médico de familia."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

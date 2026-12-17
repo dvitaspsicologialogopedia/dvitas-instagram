@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "MITOS VS REALIDAD", "tema": "SALUDAR SIN PRESIÓN", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Tiene que dar *besos a todos*?", "subtitulo": "Mito de la semana: saludar en las comidas de Navidad."},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si no da un beso al llegar, es un maleducado.", "realidad": "La educación está en **saludar**. El beso es solo **una forma** de hacerlo, y puede elegir otra."},
+  {"tipo": "cita", "cita": "Saludar, sí. *El cómo, lo elige él*"},
+  {"tipo": "tarjetas", "titulo": "Otras formas de *saludar*", "tarjetas": [["Con la mano", "Un «hola» basta"], ["Chocar los cinco", "Breve y divertido"], ["Con una misión", "Enseñar un dibujo"], ["Más tarde", "Tras un ratito"]]},
+  {"tipo": "lista", "titulo": "Cuándo conviene *consultar*", "numerada": true, "items": ["**No habla** fuera de casa durante semanas", "**Mucho malestar** antes de cada visita", "**Evita** también a niños de su edad", "Le impide **disfrutar** o ir al cole"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Anticipa", "Cuéntale quién estará y cómo será."], ["Da a elegir", "«¿Saludas con la mano o chocas?»"], ["Échale un cable", "«Ahora le apetece saludar así»."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
