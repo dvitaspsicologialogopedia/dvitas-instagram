@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "TRASTORNOS DEL SUEÑO", "tema": "BRUXISMO INFANTIL", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿*Rechina los dientes* al dormir?", "subtitulo": "3 señales para saber cuándo consultar."},
+  {"tipo": "cita", "cita": "El ruido asusta, pero *muchas veces es pasajero*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si rechina los dientes, es que tiene lombrices.", "realidad": "No suele ser la explicación. Influyen **el sueño**, la respiración nocturna y, a veces, **el estrés**."},
+  {"tipo": "lista", "titulo": "3 señales para *consultar*", "numerada": true, "items": ["Se queja de **dolor** de mandíbula o de cabeza al despertar", "Tiene los dientes **desgastados** o sensibles", "**Ronca** casi cada noche o hace pausas al respirar"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Baja el ritmo", "Última hora tranquila y sin pantallas."], ["No le despiertes", "Ni le regañes: no lo hace a propósito."], ["Apunta y cuéntalo", "Díselo a su pediatra o dentista."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

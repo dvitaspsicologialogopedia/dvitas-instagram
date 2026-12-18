@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "AUDICIÓN Y LENGUAJE", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Pasó la prueba del oído. *¿Y ahora?*", "subtitulo": "Por qué conviene seguir atentos a cómo oye."},
+  {"tipo": "lista", "titulo": "Qué ha *pasado*", "items": ["Los **pediatras andaluces** repasan el cribado auditivo del recién nacido", "Recuerdan que superarlo **no descarta** una pérdida posterior", "Si preocupa, se puede derivar **a cualquier edad**"]},
+  {"tipo": "cita", "cita": "Para aprender a hablar, *primero hay que oír bien*"},
+  {"tipo": "lista", "titulo": "Señales que conviene *comentar*", "numerada": true, "items": ["Solo atiende cuando **te ve la cara**", "No responde a **sonidos** o a su nombre", "Pide mucho que le **repitas**", "Su **lenguaje** avanza despacio"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Llámale sin que te vea", "Observa varios días, sin convertirlo en examen."], ["Pregunta en el cole", "¿Atiende igual con ruido?"], ["Habla con su pediatra", "Valorará si hace falta revisar el oído."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
