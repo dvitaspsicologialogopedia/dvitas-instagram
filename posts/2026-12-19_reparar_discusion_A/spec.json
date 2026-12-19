@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "PAREJAS", "tema": "PEDIR PERDÓN", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Quién pide *perdón* primero en casa?", "subtitulo": "Cómo reencontraros después de discutir."},
+  {"tipo": "cita", "cita": "Pedir perdón no es perder: *es cuidar lo que os une*"},
+  {"tipo": "lista", "titulo": "4 señales de que *falta reparar*", "numerada": true, "items": ["**Silencio** que dura días", "Hacer **como si nada** hubiera pasado", "El tema **vuelve** en cada discusión", "Un «perdón» seguido de un **«pero tú…»**"], "aviso": true},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "El tiempo lo arregla todo.", "realidad": "El tiempo **calma**, pero no siempre resuelve. Suele ayudar **volver a hablarlo** cuando los dos estáis tranquilos."},
+  {"tipo": "tarjetas", "titulo": "Un perdón que *llega*", "tarjetas": [["Concreto", "«Siento haberte gritado»."], ["Sin excusas", "Sin «pero», sin reproches."], ["Con escucha", "«¿Cómo te sentiste tú?»"], ["Con un cambio", "«La próxima vez pararé antes»."]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Da el primer paso", "«¿Podemos hablar de lo de ayer?»"], ["Reconoce tu parte", "Aunque sea pequeña."], ["Acordad una cosa", "Solo una, para la próxima vez."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a tu pareja"}
+ ]}

@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "SALUD MENTAL", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Salud mental: *más de 1 de cada 3*", "subtitulo": "Lo que dicen los datos de los centros de salud."},
+  {"tipo": "datos", "titulo": "Qué ha *pasado*", "filas": [["Algún problema registrado", 0.368, "36,8 %"], ["Ansiedad", 0.116, "11,6 %"], ["Trastornos del sueño", 0.094, "9,4 %"], ["Depresión", 0.05, "5 %"]], "nota": "Registros de Atención Primaria, 2024. Fuente: Informe Anual del SNS 2025, Ministerio de Sanidad."},
+  {"tipo": "cita", "cita": "Si te pasa, *no eres raro ni estás solo*"},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Es frecuente", "Ansiedad y sueño, a la cabeza."], ["Sube con la edad", "Más del 40 % desde los 50 años."], ["También en jóvenes", "Más registros que en 2016."], ["Son registros", "Cuentan a quien ya consultó."]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Ponle nombre", "¿Qué notas y desde cuándo?"], ["Cuéntaselo a alguien", "Una persona de confianza basta."], ["Consulta si dura", "O si afecta a tu sueño, trabajo o relaciones."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
