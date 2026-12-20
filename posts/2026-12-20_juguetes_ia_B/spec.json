@@ -1,0 +1,10 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "JUGUETES CON IA", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Un *juguete con IA* para Reyes?", "subtitulo": "Qué mirar antes de comprarlo."},
+  {"tipo": "cita", "cita": "Que ponga «educativo» *no garantiza* que lo sea"},
+  {"tipo": "tarjetas", "titulo": "Qué ha *pasado*", "tarjetas": [["Más oferta", "Esta Navidad hay juguetes que incorporan IA."], ["Nueva guía", "Infocop publica claves para elegir."], ["Atención especial", "A los conectados a Internet o con IA."], ["El valor", "Está en cómo se juega, no en el precio."]]},
+  {"tipo": "mito", "titulo": "Qué *significa*", "mito": "Si el juguete le habla, ya practica lenguaje.", "realidad": "Que responda solo **no ofrece necesariamente** lo mismo que **jugar con otra persona**."},
+  {"tipo": "lista", "titulo": "4 cosas que *comprobar*", "numerada": true, "items": ["¿Lleva **cámara o micrófono**?", "¿Qué **datos** recoge y dónde los guarda?", "¿Puedes **desactivar** funciones?", "¿Sus respuestas son **adecuadas a su edad**?"]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Piensa en el niño", "Su edad, sus gustos y lo que ya sabe hacer."], ["Configúralo tú antes", "Privacidad y controles familiares."], ["Juega a su lado", "Tu compañía es la mejor parte del regalo."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien ayude a los Reyes"}
+ ]}

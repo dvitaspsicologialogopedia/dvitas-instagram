@@ -128,3 +128,6 @@ Formato: `AAAA-MM-DD | A/B | EJE | tema | gancho | notas`
 2026-12-18 | B | ACTUALIDAD | Cribado auditivo neonatal y seguimiento de la audición y el lenguaje | Pasó la prueba del oído. ¿Y ahora? | automático, Reel 20:30. Fuente: AndAPap (13/12/2026), sobre el Programa de cribado neonatal de hipoacusia de Andalucía (Junta de Andalucía, 2025)
 2026-12-19 | A | PAREJAS | Reparar tras una discusión (pedir perdón) | ¿Quién pide perdón primero en casa? | automático; formato ganador (gancho-pregunta + cita + señales + mito + tarjetas + pasos)
 2026-12-19 | B | ACTUALIDAD | Salud mental en Atención Primaria (36,8 %) | Salud mental: más de 1 de cada 3 | automático, Reel 20:30. Fuente: Informe Anual del SNS 2025 (Ministerio de Sanidad), vía Infocop (16/12/2026) y EFE (10/12/2026)
+
+2026-12-20 | A | PSICOLOGÍA DE ADULTOS | Poner límites y culpa al decir que no (enfoque Navidad) | ¿Te cuesta decir que no? | automático; formato ganador (gancho-pregunta + cita + señales + mito + tarjetas + pasos)
+2026-12-20 | B | ACTUALIDAD | Juguetes con IA: qué comprobar antes de comprar | ¿Un juguete con IA para Reyes? | automático, Reel 20:30. Fuente: Infocop (15/12/2026), «¿Qué debemos tener en cuenta a la hora de elegir juegos y juguetes esta Navidad?»

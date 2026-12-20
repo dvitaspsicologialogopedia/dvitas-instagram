@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "PSICOLOGÍA DE ADULTOS", "tema": "PONER LÍMITES", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Te cuesta *decir que no*?", "subtitulo": "Poner límites en Navidad sin sentirte culpable."},
+  {"tipo": "cita", "cita": "Decir que no a un plan *no es* decir que no a una persona"},
+  {"tipo": "lista", "titulo": "5 señales de que *te falta un límite*", "numerada": true, "items": ["Dices que sí y **te arrepientes** al momento", "Das **mil explicaciones** para negarte", "Te sientes **responsable** del enfado ajeno", "Acabas las fiestas **sin energía**", "Guardas **resentimiento** en silencio"], "aviso": true},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si pongo límites, soy egoísta.", "realidad": "Un límite dicho con respeto **cuida la relación**: evita el sí que luego se cobra en **enfado o cansancio**."},
+  {"tipo": "tarjetas", "titulo": "Frases que *pueden ayudarte*", "tarjetas": [["Para ganar tiempo", "«Déjame pensarlo y te digo.»"], ["Para una parte", "«Voy a comer, pero no a cenar.»"], ["Para un tema", "«De eso hoy prefiero no hablar.»"], ["Para un no", "«Gracias por contar conmigo. Esta vez no.»"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Elige un solo límite", "El que más te alivie estas fiestas."], ["Dilo pronto y breve", "Sin justificarte de más."], ["Deja sitio a la culpa", "Puede aparecer. No significa que hagas mal."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien siempre dice que sí"}
+ ]}
