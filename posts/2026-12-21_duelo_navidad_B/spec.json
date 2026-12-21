@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "DUELO EN NAVIDAD", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Navidad con *una silla vacía*", "subtitulo": "Cómo afrontar las fiestas cuando falta alguien."},
+  {"tipo": "cita", "cita": "No hay un plazo ni una forma *correcta* de vivir el duelo"},
+  {"tipo": "lista", "titulo": "Qué ha pasado y *qué significa*", "items": ["El Consejo General de la Psicología recoge pautas de la **APA** para el duelo en Navidad", "Las fiestas pueden **intensificar el dolor**, sobre todo las primeras", "Choca el dolor con la **presión por estar feliz**"]},
+  {"tipo": "pasos", "titulo": "Si estás *en duelo*", "pasos": [["Planifica y acepta", "Estas fiestas serán diferentes."], ["Adapta tradiciones", "Cambia, deja o crea alguna nueva."], ["Recuérdale", "Una vela, su plato, una anécdota."]]},
+  {"tipo": "tarjetas", "titulo": "Si *acompañas* a alguien", "tarjetas": [["Nómbrale", "No evites hablar de quien falta."], ["No supongas", "Pregunta qué necesita."], ["Ayuda concreta", "Decoración, regalos, recados."], ["Paciencia", "El duelo puede durar años."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien hoy echa de menos a alguien"}
+ ]}

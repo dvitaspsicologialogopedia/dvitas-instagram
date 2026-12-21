@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "EVALUACIÓN NEUROPSICOLÓGICA", "tema": "ALTAS CAPACIDADES", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Muy listo, pero *se frustra* por todo?", "subtitulo": "Altas capacidades: lo que dice la evidencia."},
+  {"tipo": "cita", "cita": "Su cabeza puede ir *por delante* de su edad. Sus emociones, no siempre"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si tiene altas capacidades, todo le resultará fácil.", "realidad": "Pueden aparecer **perfeccionismo**, frustración o desajuste con su grupo. La capacidad **no protege** de pasarlo mal."},
+  {"tipo": "lista", "titulo": "Señales que merecen una *valoración*", "numerada": true, "items": ["Aprende **muy rápido** y se aburre con la repetición", "Se frustra mucho si algo **no le sale a la primera**", "Hace **preguntas profundas** impropias de su edad", "Le cuesta encajar con **niños de su edad**", "Rinde **por debajo** de lo que parece capaz"], "aviso": true},
+  {"tipo": "tarjetas", "titulo": "Qué mira una *evaluación*", "tarjetas": [["Capacidad", "Razonamiento, memoria, velocidad"], ["Creatividad", "Ideas originales y flexibles"], ["Emociones", "Autoestima, frustración, ajuste"], ["Aprendizaje", "Rendimiento y estilo de trabajo"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Elogia el esfuerzo", "No solo el resultado."], ["Normaliza el error", "Cuéntale alguno tuyo."], ["Habla con el colegio", "Comparte lo que ves en casa."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
