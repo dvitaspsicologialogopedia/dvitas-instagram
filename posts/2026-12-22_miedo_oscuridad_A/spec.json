@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "PSICOLOGÍA INFANTIL", "tema": "MIEDO A LA OSCURIDAD", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Le da miedo *apagar la luz*?", "subtitulo": "Miedo a la oscuridad: qué es normal y cómo ayudarle."},
+  {"tipo": "cita", "cita": "Para él, el monstruo *es real*. Su miedo también"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si le dejas la luz encendida, nunca superará el miedo.", "realidad": "Entre los 3 y los 6 años es un miedo **evolutivo y frecuente**. Una luz tenue puede ser un **apoyo temporal** mientras gana seguridad."},
+  {"tipo": "lista", "titulo": "Señales para *consultar*", "numerada": true, "items": ["El miedo **dura meses** y va a más", "Le impide **dormir** casi todas las noches", "Evita estar solo **también de día**", "Aparecen **dolores** o llanto intenso al acostarse", "Afecta al **colegio** o al ánimo"], "aviso": true},
+  {"tipo": "tarjetas", "titulo": "Lo que *ayuda*", "tarjetas": [["Escuchar", "Que cuente qué le asusta"], ["Rutina", "Mismos pasos cada noche"], ["Pantallas", "Fuera antes de dormir"], ["Valentía", "Elogia cada pequeño paso"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Valida sin burlas", "«Entiendo que te asuste»."], ["Juega con la luz", "Linternas y sombras de día."], ["Retírate poco a poco", "Del lado de la cama a la puerta."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

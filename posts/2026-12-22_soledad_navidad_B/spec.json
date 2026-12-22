@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "SOLEDAD EN NAVIDAD", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Te sientes *solo* en Navidad?", "subtitulo": "No eres el único: 1 de cada 5 adultos en España."},
+  {"tipo": "lista", "titulo": "Qué *ha pasado*", "items": ["Infocop publica hoy **claves** para la soledad en fiestas", "En España, el **20,2 %** de los adultos siente soledad no deseada", "El **81,1 %** de ellos lleva **dos años o más** así"]},
+  {"tipo": "cita", "cita": "Estar solo no es lo mismo que *sentirse solo*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "En Navidad hay que estar feliz y rodeado de gente.", "realidad": "**No existe una única forma** correcta de vivir las fiestas. La presión por estar alegre puede **aumentar** el malestar."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Planifica los días difíciles", "Y mantén tus rutinas."], ["Cuida otros vínculos", "Amigos, vecinos, voluntariado."], ["No te compares", "Con la Navidad de anuncios y redes."], ["Escribe a alguien", "Quizá también lo necesita."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
