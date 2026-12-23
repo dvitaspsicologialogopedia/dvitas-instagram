@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "SALUD MENTAL DOCENTE", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Quién *cuida* a quien enseña?", "subtitulo": "7 de cada 10 docentes que pidieron ayuda tenían ansiedad."},
+  {"tipo": "lista", "titulo": "Qué *ha pasado*", "items": ["El Defensor del Profesor (ANPE) atendió **2.402 casos** en el curso 2025-2026", "Un **19,9 % más** que el curso anterior", "El **72 %** de los docentes atendidos presentaba **ansiedad**"]},
+  {"tipo": "cita", "cita": "El bienestar del docente *también se nota en el aula*"},
+  {"tipo": "tarjetas", "titulo": "Qué *significa*", "tarjetas": [["Estrés sostenido", "Puede derivar en ansiedad y agotamiento"], ["Conflictos", "Con alumnado y familias, los más citados"], ["Falta de apoyo", "El 47 % se siente poco respaldado"], ["Pedir ayuda", "Es un paso de cuidado, no de debilidad"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Si eres docente", "Desconecta en vacaciones y vigila insomnio o irritabilidad."], ["Si eres familia", "Habla con el profesorado con respeto y por los cauces del centro."], ["Si el malestar sigue", "Consulta con un profesional."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a un docente que lo necesite"}
+ ]}

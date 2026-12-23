@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "LOGOPEDIA DE ADULTOS", "tema": "DISFONÍA", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Te quedas *sin voz* a menudo?", "subtitulo": "Villancicos, cenas y ruido: tu voz también se cansa."},
+  {"tipo": "cita", "cita": "La voz es una herramienta: *también se puede lesionar*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "La ronquera siempre se pasa sola, no hay que hacer nada.", "realidad": "Muchas veces sí, pero si **dura más de 2–3 semanas** conviene revisarla. Detrás puede haber un **mal uso de la voz** o una lesión."},
+  {"tipo": "lista", "titulo": "Señales para *consultar*", "numerada": true, "items": ["Ronquera que dura **más de 2–3 semanas**", "Voz que se **cansa** al final del día", "**Dolor** o esfuerzo al hablar", "Te cuesta **hacerte oír**", "Pierdes la voz **cada pocas semanas**"], "aviso": true},
+  {"tipo": "tarjetas", "titulo": "Quién está más *expuesto*", "tarjetas": [["Docentes", "Hablan muchas horas"], ["Atención al público", "Teléfono y mostrador"], ["Cantantes y coros", "Ensayos intensos"], ["Padres y madres", "Hablar por encima del ruido"]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Bebe agua", "A pequeños sorbos, a lo largo del día."], ["No grites sobre el ruido", "Acércate a quien te escucha."], ["Haz pausas de voz", "Unos minutos en silencio."], ["Evita carraspear", "Mejor traga saliva o bebe."]]},
+  {"tipo": "cierre", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
