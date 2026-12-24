@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "PRIMER MÓVIL", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Un *móvil* para Reyes?", "subtitulo": "Los pediatras piden retrasar al máximo el primero."},
+  {"tipo": "lista", "titulo": "Qué *ha pasado*", "items": ["La **Asociación Española de Pediatría** (AEP) lo ha recordado esta semana", "Recomienda **retrasar al máximo** el primer móvil o juguete conectado", "Antes, valorar **edad, madurez** y si podemos **supervisarlo**"]},
+  {"tipo": "tarjetas", "titulo": "Pantallas por *edad* (AEP)", "tarjetas": [["0 a 6 años", "Evitarlas"], ["7 a 12 años", "Menos de 1 hora al día"], ["13 a 16 años", "Menos de 2 horas al día"], ["Incluye", "Cole y deberes"]]},
+  {"tipo": "cita", "cita": "Antes de comprarlo: *¿para qué lo necesita?*"},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Si es para llamar", "Un teléfono sin Internet puede bastar."], ["Si es para jugar", "Regala juego, deporte o tiempo juntos."], ["Si ya lo tiene", "Normas claras y sin móvil en el dormitorio."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien esté pensando en regalarlo"}
+ ]}

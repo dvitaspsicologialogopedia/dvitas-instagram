@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "MITOS VS REALIDAD", "tema": "ABURRIRSE EN VACACIONES", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Se aburre en *vacaciones*?", "subtitulo": "Mito de la semana: llenarle cada minuto del día."},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si se aburre, es que no le estás dando suficientes planes.", "realidad": "Aburrirse **un rato** es normal y puede ayudarle a **inventar, crear y decidir** por sí mismo."},
+  {"tipo": "cita", "cita": "Del *«me aburro»* nacen muchos juegos"},
+  {"tipo": "tarjetas", "titulo": "Un rincón para *el aburrimiento*", "tarjetas": [["Caja de cartón", "Casa, coche o castillo"], ["Papel y colores", "Dibujar sin ficha"], ["Cocina juntos", "Medir, mezclar, probar"], ["Cuentos", "Inventar el final"]]},
+  {"tipo": "lista", "titulo": "Cuándo conviene *consultar*", "numerada": true, "items": ["**Nada le interesa** durante semanas", "Está **triste o irritable** casi todo el día", "Ha dejado de **jugar** con otros niños", "Solo se calma con **pantallas**"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Aguanta el «me aburro»", "No lo resuelvas al momento."], ["Deja materiales a mano", "Sencillos y sin instrucciones."], ["Comparte el plan", "«¿Qué se te ocurre hacer?»"]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
