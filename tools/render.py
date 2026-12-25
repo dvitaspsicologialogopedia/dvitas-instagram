@@ -20,7 +20,7 @@ Tipos de slide:
   cta       {"titulo"}
   cierre    {"titulo", "texto"}
 
-Salida: slide_1.jpg … (1080x1350) y, si reel=true, reel.mp4 (1080x1920, sin audio, con zoom suave y fundidos).
+Salida: slide_1.jpg … (1080x1350) y, si reel=true, reel.mp4 (1080x1920, sin audio) a partir de "reel_guion" (ver tools/reel.py).
 """
 import json, os, re, subprocess, sys, shutil
 from PIL import Image, ImageDraw, ImageFont
@@ -410,6 +410,9 @@ def draw_slide(s, i, n, th, eje, tema, base=None, story=False):
 
 def render(spec_path):
     spec = json.load(open(spec_path, encoding="utf-8"))
+    if spec.get("reel"):
+        from reel import make_reel_guion, validar
+        validar(spec)
     out = os.path.dirname(os.path.abspath(spec_path))
     th = Theme(spec.get("fondo", "azul"))
     eje, tema = spec["eje"].upper(), spec["tema"].upper()
@@ -438,7 +441,7 @@ def render(spec_path):
     for fp in frames:
         os.remove(fp)
     if spec.get("reel"):
-        make_reel(files, th, out)
+        make_reel_guion(spec, out)   # Reel propio (tools/reel.py), nunca las slides del carrusel
 
 
 def make_story(s, i, n, th, eje, tema, path, SH=1920):

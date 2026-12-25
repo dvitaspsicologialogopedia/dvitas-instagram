@@ -85,7 +85,27 @@ El eje de la píldora es la **categoría real** de la pieza: MITOS VS REALIDAD, 
   {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
  ]}
 ```
-`fondo`: "azul" (carrusel A) o "crema" (carrusel B). `reel: true` solo en el crema (el Reel sale con zoom suave y fundidos). `tema`: 1–3 palabras.
+`fondo`: "azul" (carrusel A) o "crema" (carrusel B). `reel: true` solo en el crema y siempre con `reel_guion` (ver "Guion del Reel"). `tema`: 1–3 palabras.
+
+## Guion del Reel (obligatorio desde el 26/12/2026, petición de Estefanía)
+El Reel **ya no se hace con las slides del carrusel**: salían dos publicaciones con la misma portada en la cuadrícula. Ahora es un vídeo propio de texto en movimiento con el círculo naranja (`tools/reel.py`). Añade al `spec.json` del crema:
+```json
+"reel_guion": [
+ {"texto": "«Todos en clase *tienen móvil* menos yo»", "icono": "movil"},
+ {"texto": "Y tú ya estás *dudando*", "icono": "pregunta"},
+ {"texto": "Los pediatras piden *retrasarlo* al máximo", "icono": "reloj"},
+ {"texto": "Antes de comprarlo, hazte *una pregunta*", "icono": "bocadillo"},
+ {"texto": "¿Para *qué* lo necesita?", "icono": "pregunta"},
+ {"texto": "Si es para llamar, puede bastar uno *sin Internet*", "icono": "check"},
+ {"texto": "Envíaselo a quien esté *escribiendo la carta*", "icono": "corazon"},
+ {"texto": "Porque mañana volverá a *decirte…*", "icono": "bocadillo"}]
+```
+- 6–8 escenas, máximo 11 palabras cada una (mejor 4–8), 12–22 s en total. Iconos: movil, reloj, bocadillo, pregunta, luna, corazon, check, cara (pasa de triste a tranquila).
+- **Escena 1 = una escena cotidiana o una frase que se oye en casa**, nunca un titular de noticia ni el título del carrusel (el generador lo rechaza si coincide). Piensa 5 ganchos y elige el mejor.
+- Orden: gancho → tensión → qué dice la fuente, en una frase → pauta concreta → "Envíaselo a…" → última frase que enlaza con la primera (bucle).
+- Datos solo de la fuente. Las frases cotidianas son situaciones genéricas, nunca citas de pacientes.
+- Escribe también `caption_reel.txt` y úsalo como texto del post del Reel **en lugar de `caption.txt`**: primera línea distinta a la del carrusel, 2–4 líneas, una pregunta fácil de contestar, CTA de cita, 5–8 hashtags y la fuente.
+- Tras generar, mira `reel_portada.jpg` con Read.
 
 ## Caption
 - Primera línea = gancho. 4–8 líneas claras, lenguaje cercano y riguroso.
