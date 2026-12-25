@@ -8,10 +8,12 @@ Contenido que se **guarde, se comparta y genere conversación**, y que lleve a l
 ## Ritmo
 | Día | Feed | Stories | Reel |
 |---|---|---|---|
-| Todos los días | Carrusel A (azul, eje del día) 13:30 + Carrusel B (crema, actualidad) 18:00 | 2 del A + 2 del B (vídeo, carrusel completo) | Del B, 20:30 |
+| Todos los días | Instagram: solo carrusel A (azul, eje del día) 13:30. Carrusel B (crema, actualidad) 18:00 solo en Facebook, TikTok y Google Business | 2 del A (vídeo, carrusel completo) | Tema del B, 20:30 |
 
-- Carruseles: Instagram, Facebook, TikTok (fotos) y Google Business (publicación con la primera imagen).
-- Stories automáticas (4 al día, en vídeo 1080×1920 a pantalla completa, sin botón DESLIZA ni número de página; las genera `render.py`): cada carrusel completo se publica en 2 stories de vídeo de ≈17 s (≈6 s por slide, con fundidos): `story_1.mp4` (primera mitad, desde la portada) y `story_2.mp4` (segunda mitad, hasta el cierre). Azul: 13:35 y 19:00. Crema: 18:05 y 21:00. Nunca subir `slide_*.jpg` como story. Las encuestas y cajas de preguntas no se pueden programar desde Metricool: van en el guion de las 9:00 por si Estefanía quiere añadirlas.
+**Desde el 26/12/2026 (decisión delegada por Estefanía):** en Instagram la noticia del día sale solo como Reel. Ni el carrusel crema ni sus stories se publican en Instagram, para no repetir tema. Revisar el resultado el 11/01/2027 con las métricas.
+
+- Carrusel A: Instagram, Facebook, TikTok (fotos) y Google Business (primera imagen). Carrusel B: Facebook, TikTok (fotos) y Google Business; **nunca Instagram**.
+- Stories automáticas (2 al día, solo del azul, en vídeo 1080×1920 a pantalla completa, sin botón DESLIZA ni número de página; las genera `render.py`): cada carrusel completo se publica en 2 stories de vídeo de ≈17 s (≈6 s por slide, con fundidos): `story_1.mp4` (primera mitad, desde la portada) y `story_2.mp4` (segunda mitad, hasta el cierre). Azul: 13:35 y 19:00. Las del crema se generan pero no se publican. Nunca subir `slide_*.jpg` como story. Las encuestas y cajas de preguntas no se pueden programar desde Metricool: van en el guion de las 9:00 por si Estefanía quiere añadirlas.
 - Reels (del crema): Instagram, TikTok y Facebook Reel. YouTube aún no está conectado.
 
 ## Música de los Reels
