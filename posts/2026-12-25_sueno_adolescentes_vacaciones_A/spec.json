@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "TRASTORNOS DEL SUEÑO", "tema": "SUEÑO ADOLESCENTE", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Tu adolescente *vive de noche*?", "subtitulo": "3 señales para saber cuándo consultar."},
+  {"tipo": "cita", "cita": "No es pereza: *su reloj interno se retrasa* en la adolescencia"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "En vacaciones da igual: ya recuperará el sueño durmiendo hasta mediodía.", "realidad": "Los horarios muy cambiantes **desajustan el reloj interno** y la vuelta a clase cuesta mucho más."},
+  {"tipo": "lista", "titulo": "3 señales para *consultar*", "numerada": true, "items": ["Tarda **más de una hora** en dormirse casi cada noche", "Se queda **dormido en clase** o de día aunque duerma muchas horas", "Está **irritable o desanimado** y se aísla con el móvil de madrugada"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Horario con margen", "Que se levante como mucho 1–2 h más tarde."], ["Luz por la mañana", "Salir a la calle ayuda a ajustar el reloj."], ["Móvil fuera del cuarto", "Pactadlo juntos, también los adultos."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

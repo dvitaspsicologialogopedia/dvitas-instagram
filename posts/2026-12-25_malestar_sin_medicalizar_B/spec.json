@@ -1,0 +1,9 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "MALESTAR EMOCIONAL", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Estar triste *no siempre es un trastorno*", "subtitulo": "Lo dice una nueva guía de Sanidad."},
+  {"tipo": "tarjetas", "titulo": "Qué ha *pasado*", "tarjetas": [["Nueva guía", "Manual de Sanidad para profesionales."], ["Idea clave", "No todo malestar necesita tratamiento."], ["Sin sobrediagnóstico", "Evitar etiquetas que no hacen falta."], ["Puerta abierta", "Poder volver a consultar si empeora."]]},
+  {"tipo": "cita", "cita": "La tristeza, el miedo o la angustia *pueden ser respuestas normales* a lo que vivimos"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si lo estoy pasando mal, necesito una pastilla o un diagnóstico.", "realidad": "A veces basta con **ser escuchado** y apoyarse en tus recursos. Otras sí hace falta tratamiento: lo valora **un profesional**."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Ponle nombre", "¿Qué siento y por qué ahora?"], ["Apóyate en tu gente", "Hablar, rutinas, descanso, moverte."], ["Consulta si no cede", "Si dura semanas o te impide tu vida."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
