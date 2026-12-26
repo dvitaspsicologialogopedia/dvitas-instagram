@@ -1,0 +1,19 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "FIESTAS SIN AGOBIO", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Las fiestas *no son una maratón*", "subtitulo": "4 consejos de los pediatras para disfrutarlas."},
+  {"tipo": "tarjetas", "titulo": "Qué *recomiendan*", "tarjetas": [["Agenda manejable", "Elegir planes y decir no sin culpa."], ["Salud primero", "Rutinas, sueño, comida, moverse."], ["Atentos a ellos", "Cambios de humor, rabietas, nervios."], ["Lo sencillo", "Un detalle vale más que muchos regalos."]]},
+  {"tipo": "cita", "cita": "Un niño cansado no es un niño malo: *es un niño que necesita parar*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si no vamos a todo, los niños se pierden la Navidad.", "realidad": "Disfrutan más con **menos planes y más calma**. Las visitas largas pueden **esperar a otro momento**."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Mira la agenda", "Hasta Reyes, quédate con lo importante."], ["Guarda huecos libres", "Días sin planes también cuentan."], ["Protege el sueño", "Siestas y horarios, con flexibilidad."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ],
+ "reel_guion": [
+  {"texto": "«Hoy comida en casa de *los abuelos*»", "icono": "reloj"},
+  {"texto": "«Y esta tarde, *cumpleaños del primo*»", "icono": "reloj"},
+  {"texto": "Y al final del día, *llanto y rabietas*", "icono": "cara"},
+  {"texto": "Los pediatras lo dicen claro: *agenda manejable*", "icono": "check"},
+  {"texto": "Elige planes y *di que no* sin culpa", "icono": "bocadillo"},
+  {"texto": "Guarda días *sin planes* y cuida el sueño", "icono": "luna"},
+  {"texto": "Envíaselo a quien tenga *la agenda a tope*", "icono": "corazon"},
+  {"texto": "Porque mañana toca otra vez *comida en casa…*", "icono": "pregunta"}
+ ]}

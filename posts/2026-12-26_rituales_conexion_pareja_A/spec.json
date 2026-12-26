@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "PAREJAS", "tema": "RITUALES DE CONEXIÓN", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Convivís, pero *ya no os veis*?", "subtitulo": "La conexión se cuida en lo pequeño."},
+  {"tipo": "cita", "cita": "Las parejas no se alejan en un gran momento: *se alejan en mil pequeños*"},
+  {"tipo": "lista", "titulo": "Señales de que *os falta conexión*", "numerada": true, "items": ["Solo habláis de **logística**: compras, horarios, niños", "Estáis juntos, pero **cada uno en su pantalla**", "Ya no preguntáis **qué tal el día** de verdad", "Las muestras de cariño son **cada vez más raras**", "Os sentís más **compañeros de piso** que pareja"], "aviso": true},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Para reconectar hace falta un viaje o una gran escapada.", "realidad": "Ayudan más los **gestos pequeños y repetidos**: responder cuando el otro te busca, un rato a solas cada día."},
+  {"tipo": "tarjetas", "titulo": "Rituales que *suman*", "tarjetas": [["Saludo y despedida", "Un beso o un abrazo de verdad."], ["10 minutos al día", "Sin pantallas ni temas pendientes."], ["Una pregunta", "«¿Qué ha sido lo mejor de hoy?»"], ["Un plan a dos", "Aunque sea un paseo corto."]]},
+  {"tipo": "pasos", "titulo": "Lo que sí podéis hacer *hoy*", "pasos": [["Elegid un ritual", "Solo uno, fácil de mantener."], ["Responded al otro", "Si te cuenta algo, deja el móvil y mira."], ["Hablad de cómo estáis", "No solo de lo que hay que hacer."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a tu pareja"}
+ ]}
