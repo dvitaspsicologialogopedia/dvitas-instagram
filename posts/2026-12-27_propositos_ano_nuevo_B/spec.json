@@ -1,0 +1,19 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "PROPÓSITOS 2027", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Propósitos 2027: *menos lista, más hábito*", "subtitulo": "5 claves de la psicología para que duren."},
+  {"tipo": "tarjetas", "titulo": "Qué *recomiendan*", "tarjetas": [["Empieza con poco", "Metas que puedas cumplir."], ["Uno cada vez", "No cambies toda tu vida a la vez."], ["Cuéntalo", "A tu familia, amigos o un grupo."], ["Pide apoyo", "Si te desbordas, un psicólogo ayuda."]]},
+  {"tipo": "cita", "cita": "Un tropiezo no es un fracaso: *es parte del cambio*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si fallo una semana, ya he fracasado.", "realidad": "La perfección no es realista. Lo importante es **retomarlo** en lugar de **abandonarlo del todo**."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Elige un solo propósito", "El que más te importe."], ["Hazlo pequeño", "Tres días a la semana, no siete."], ["Busca un compañero", "Alguien con quien compartir avances."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ],
+ "reel_guion": [
+  {"texto": "«Este año sí: *gimnasio, inglés y leer*»", "icono": "bocadillo"},
+  {"texto": "Y a mediados de enero, *todo abandonado*", "icono": "cara"},
+  {"texto": "La psicología lo explica: *empieza con poco*", "icono": "check"},
+  {"texto": "Cambia *un hábito* cada vez", "icono": "reloj"},
+  {"texto": "Si fallas un día, *retómalo* sin castigarte", "icono": "corazon"},
+  {"texto": "Y cuéntaselo a alguien: *el apoyo suma*", "icono": "bocadillo"},
+  {"texto": "Envíaselo a quien ya tenga *la lista escrita*", "icono": "corazon"},
+  {"texto": "Antes de decir otra vez *«este año sí…»*", "icono": "pregunta"}
+ ]}
