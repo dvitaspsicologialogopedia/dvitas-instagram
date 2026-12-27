@@ -33,11 +33,14 @@ Contenido que se **guarde, se comparta y genere conversación**, y que lleve a l
 |---|---|---|
 | Lunes | EVALUACIÓN NEUROPSICOLÓGICA | Cuándo evaluar, qué incluye, mitos de los tests, TDAH más allá de la hiperactividad, dislexia, altas capacidades |
 | Martes | PSICOLOGÍA INFANTIL | Miedos, rabietas, adaptación al colegio, señales de alerta emocional, celos entre hermanos |
-| Miércoles | Semanas alternas: LOGOPEDIA INFANTIL / LOGOPEDIA DE ADULTOS | Infantil: señales de alerta por edad, juegos para estimular el habla, pronunciación (r, l), "ya hablará", tartamudez infantil. Adultos: afasia tras ictus, disfonía, tartamudez adulta, rehabilitación cognitiva |
+| Miércoles (hasta el 06/01/2027) | Semanas alternas: LOGOPEDIA INFANTIL / LOGOPEDIA DE ADULTOS | Infantil: señales de alerta por edad, juegos para estimular el habla, pronunciación (r, l), "ya hablará", tartamudez infantil. Adultos: afasia tras ictus, disfonía, tartamudez adulta, rehabilitación cognitiva |
+| **Miércoles (desde el 13/01/2027, permanente)** | **DIVEREXPRESA** | Lee `diverexpresa.md` antes de crear: calendario, ganchos y textos. Áreas: afasia, disfonía, trastorno del lenguaje, expresión verbal, comunicación no verbal, redacción, hablar en público |
 | Jueves | FAMILIA | Rutinas, deberes, comunicación en casa, pantallas, preparar una evaluación |
 | Viernes | TRASTORNOS DEL SUEÑO | Rutina de sueño, despertares, ronquidos, cuándo consultar (con la Dra. Fernández Fígares) |
 | Sábado | PAREJAS (única pieza de parejas de la semana) | Discutir bien, comunicación, estrés y convivencia, crianza en pareja, celos, reparar tras una discusión |
 | Domingo | PSICOLOGÍA DE ADULTOS | Ansiedad, estrés y agotamiento, duelo, autoestima, insomnio y rumiación, cuándo pedir ayuda |
+
+**DIVEREXPRESA es eje fijo permanente (decisión de Estefanía, 27/12/2026).** Todos los miércoles desde el 13/01/2027, el carrusel A sigue `diverexpresa.md`. Además, el Reel de los domingos 17, 24 y 31 de enero y 7 de febrero de 2027 es el de `diverexpresa.md` en vez del de la noticia; el carrusel crema de esos domingos no cambia.
 
 ## Carrusel B (crema) · ACTUALIDAD, todos los días, con Reel
 Eje de la píldora: "ACTUALIDAD"; tema: 1–3 palabras de la noticia (p. ej. "PANTALLAS Y SUEÑO").
