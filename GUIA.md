@@ -8,9 +8,19 @@ Contenido que se **guarde, se comparta y genere conversación**, y que lleve a l
 ## Ritmo
 | Día | Feed | Stories | Reel |
 |---|---|---|---|
-| Todos los días | Instagram: solo carrusel A (azul, eje del día) 13:30. Carrusel B (crema, actualidad) 18:00 solo en Facebook, TikTok y Google Business | 2 del A (vídeo, carrusel completo) | Tema del B, 20:30 |
+| Todos los días | Carrusel A (azul, eje del día) a la hora de prueba de la tabla de abajo. Carrusel B (crema, actualidad) 18:00 solo en Facebook, TikTok y Google Business | 2 del A (vídeo, carrusel completo): A + 5 min y A + 1 h 30 min | Tema del B, 20:30 |
 
 **Desde el 26/12/2026 (decisión delegada por Estefanía):** en Instagram la noticia del día sale solo como Reel. Ni el carrusel crema ni sus stories se publican en Instagram, para no repetir tema. Revisar el resultado el 11/01/2027 con las métricas.
+
+**Prueba de horas (confirmada por Estefanía el 28/12/2026, del 29/12/2026 al 11/01/2027):** el carrusel A (Instagram, Facebook, TikTok y Google Business) se publica a las horas que da Metricool:
+| Día | Carrusel A | Story 1 | Story 2 |
+|---|---|---|---|
+| Lunes, martes, miércoles y domingo | 21:00 | 21:05 | 22:30 |
+| Jueves y viernes | 15:30 | 15:35 | 17:00 |
+| Sábado | 19:00 | 19:05 | 20:30 |
+El carrusel B (18:00) y el Reel (20:30) no cambian. El 11/01/2027 comparar alcance, guardados y compartidos del feed con las semanas a las 13:30 y proponer a Estefanía mantenerlo o volver.
+
+**Reel, escena 1 (confirmado por Estefanía el 28/12/2026):** empieza siempre con una escena de casa con niños o familia (una frase que se oye en casa o un momento cotidiano), aunque la noticia sea de adultos: busca el ángulo familiar. Fue lo que mejor funcionó (Reel del 26/12: 35 personas, 4,6 s vistos).
 
 - Carrusel A: Instagram, Facebook, TikTok (fotos) y Google Business (primera imagen). Carrusel B: Facebook, TikTok (fotos) y Google Business; **nunca Instagram**.
 - Stories automáticas (2 al día, solo del azul, en vídeo 1080×1920 a pantalla completa, sin botón DESLIZA ni número de página; las genera `render.py`): cada carrusel completo se publica en 2 stories de vídeo de ≈17 s (≈6 s por slide, con fundidos): `story_1.mp4` (primera mitad, desde la portada) y `story_2.mp4` (segunda mitad, hasta el cierre). Azul: 13:35 y 19:00. Las del crema se generan pero no se publican. Nunca subir `slide_*.jpg` como story. Las encuestas y cajas de preguntas no se pueden programar desde Metricool: van en el guion de las 9:00 por si Estefanía quiere añadirlas.
@@ -106,7 +116,7 @@ El Reel **ya no se hace con las slides del carrusel**: salían dos publicaciones
  {"texto": "Porque mañana volverá a *decirte…*", "icono": "bocadillo"}]
 ```
 - 6–8 escenas, máximo 11 palabras cada una (mejor 4–8), 12–22 s en total. Iconos: movil, reloj, bocadillo, pregunta, luna, corazon, check, cara (pasa de triste a tranquila).
-- **Escena 1 = una escena cotidiana o una frase que se oye en casa**, nunca un titular de noticia ni el título del carrusel (el generador lo rechaza si coincide). Piensa 5 ganchos y elige el mejor.
+- **Escena 1 = una escena de casa con niños o familia, o una frase que se oye en casa**, nunca un titular de noticia ni el título del carrusel (el generador lo rechaza si coincide). Piensa 5 ganchos y elige el mejor.
 - Orden: gancho → tensión → qué dice la fuente, en una frase → pauta concreta → "Envíaselo a…" → última frase que enlaza con la primera (bucle).
 - Datos solo de la fuente. Las frases cotidianas son situaciones genéricas, nunca citas de pacientes.
 - Escribe también `caption_reel.txt` y úsalo como texto del post del Reel **en lugar de `caption.txt`**: primera línea distinta a la del carrusel, 2–4 líneas, una pregunta fácil de contestar, CTA de cita, 5–8 hashtags y la fuente.
