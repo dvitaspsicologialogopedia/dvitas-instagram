@@ -1,0 +1,40 @@
+{
+ "eje": "DIVEREXPRESA",
+ "tema": "HABLAR EN PÚBLICO",
+ "reel": true,
+ "reel_guion": [
+  {
+   "texto": "«¿Quién quiere *salir primero?*»",
+   "icono": "bocadillo"
+  },
+  {
+   "texto": "Y tú miras *al suelo*",
+   "icono": "pregunta"
+  },
+  {
+   "texto": "Te late el corazón y *te quedas en blanco*",
+   "icono": "corazon"
+  },
+  {
+   "texto": "Evitarlo siempre *suele aumentar el miedo*",
+   "icono": "reloj"
+  },
+  {
+   "texto": "Empieza pequeño: *una frase*, ante una persona",
+   "icono": "bocadillo"
+  },
+  {
+   "texto": "Lo trabajamos en DVITAS con *DIVEREXPRESA*",
+   "icono": "check"
+  },
+  {
+   "texto": "Envíaselo a quien *siempre dice «paso»*",
+   "icono": "corazon"
+  },
+  {
+   "texto": "Porque volverán a preguntar: *¿quién sale primero?*",
+   "icono": "pregunta"
+  }
+ ],
+ "slides": []
+}

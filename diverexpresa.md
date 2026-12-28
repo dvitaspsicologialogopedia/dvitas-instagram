@@ -13,6 +13,8 @@ Decisión de Estefanía (27/12/2026): DIVEREXPRESA entra en el plan **de forma p
 - Límites: sin promesas de resultados ni de eficacia demostrada del método, sin casos ni testimonios de pacientes, sin diagnósticos a distancia.
 
 ## Calendario cerrado
+**Las 9 piezas de esta tabla ya están programadas en Metricool (28/12/2026, a petición de Estefanía): no volver a crearlas.** Esos miércoles no se hace el carrusel A ni sus stories; esos domingos se hace el carrusel crema, pero no el Reel.
+
 | Fecha (2027) | Formato | Área | Gancho | Texto |
 |---|---|---|---|---|
 | Mié 13/01, 13:30 | Carrusel A | Presentación del método | Sabes qué decir, pero no te sale | 1 |

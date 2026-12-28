@@ -1,0 +1,78 @@
+{
+ "fondo": "azul",
+ "eje": "DIVEREXPRESA",
+ "tema": "NUESTRO MÉTODO",
+ "reel": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "titulo": "Sabes qué decir, pero *no te sale*",
+   "subtitulo": "La voz, las palabras o los nervios pueden ponerse en medio."
+  },
+  {
+   "tipo": "cita",
+   "cita": "Comunicarse es mucho más que *hablar bien*"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "¿Te suena *alguna?*",
+   "items": [
+    "Terminas el día **sin voz**",
+    "Buscas una palabra y **no llega**",
+    "Evitas **hablar en público**",
+    "Reescribes un correo **cinco veces**",
+    "Tu hijo o hija **no logra explicarse**"
+   ],
+   "aviso": true
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Qué trabaja *DIVEREXPRESA*",
+   "tarjetas": [
+    [
+     "Voz",
+     "Disfonía"
+    ],
+    [
+     "Lenguaje",
+     "Afasia y trastorno del lenguaje"
+    ],
+    [
+     "Expresión",
+     "Verbal, no verbal y escrita"
+    ],
+    [
+     "Hablar en público",
+     "Y perder el miedo a hacerlo"
+    ]
+   ],
+   "nota": "Método propio de neurologopedia de DVITAS, en Málaga."
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Cómo *empezamos*",
+   "pasos": [
+    [
+     "Primera entrevista",
+     "Si es menor, solo con la familia."
+    ],
+    [
+     "Valoración",
+     "Vemos cuál es tu punto de partida."
+    ],
+    [
+     "Objetivo",
+     "Acordamos qué quieres conseguir."
+    ],
+    [
+     "Intervención y revisión",
+     "Adaptada a ti, con seguimiento."
+    ]
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Guárdalo y *envíaselo* a quien lo necesite"
+  }
+ ]
+}

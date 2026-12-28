@@ -1,0 +1,71 @@
+{
+ "fondo": "azul",
+ "eje": "DIVEREXPRESA",
+ "tema": "HABLAR EN PÚBLICO",
+ "reel": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Te toca exponer y *te bloqueas?*",
+   "subtitulo": "Clase, reunión, oposición o entrevista: se puede entrenar."
+  },
+  {
+   "tipo": "cita",
+   "cita": "No necesitas perder los nervios: necesitas *saber qué hacer con ellos*"
+  },
+  {
+   "tipo": "mito",
+   "titulo": "Mito vs *realidad*",
+   "mito": "Quien habla bien en público nació así.",
+   "realidad": "Hablar en público es una **habilidad**. Se trabaja la voz, el ritmo, las pausas y el **mensaje**."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Dónde solemos *atascarnos*",
+   "tarjetas": [
+    [
+     "La voz",
+     "Tiembla o se queda sin aire"
+    ],
+    [
+     "El ritmo",
+     "Hablas cada vez más rápido"
+    ],
+    [
+     "El cuerpo",
+     "No sabes qué hacer con las manos"
+    ],
+    [
+     "El mensaje",
+     "Te vas por las ramas"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Antes de tu *próxima exposición*",
+   "pasos": [
+    [
+     "Resume en una frase",
+     "¿Qué quieres que recuerden?"
+    ],
+    [
+     "Aprende el principio",
+     "La primera frase, muy ensayada."
+    ],
+    [
+     "Ensaya en voz alta",
+     "Leerlo en silencio no es lo mismo."
+    ],
+    [
+     "Marca las pausas",
+     "Escríbelas en tus notas."
+    ]
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Guárdalo y *envíaselo* a quien lo necesite"
+  }
+ ]
+}

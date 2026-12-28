@@ -1,0 +1,71 @@
+{
+ "fondo": "azul",
+ "eje": "DIVEREXPRESA",
+ "tema": "COMUNICACIÓN NO VERBAL",
+ "reel": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "titulo": "Dices que sí. *Tu cara, no*",
+   "subtitulo": "Cuando el gesto y las palabras no cuentan lo mismo."
+  },
+  {
+   "tipo": "cita",
+   "cita": "También comunicas *cuando te callas*"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que hablas *sin palabras*",
+   "tarjetas": [
+    [
+     "La mirada",
+     "Muestra a quién atiendes"
+    ],
+    [
+     "El tono",
+     "Cambia el sentido de la frase"
+    ],
+    [
+     "Las manos",
+     "Acompañan o distraen"
+    ],
+    [
+     "La distancia",
+     "Acerca o incomoda"
+    ]
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "Mito vs *realidad*",
+   "mito": "Si cruza los brazos, es que está a la defensiva.",
+   "realidad": "Un gesto suelto **no demuestra nada**. Puede tener frío o estar a gusto así. Importan el **contexto** y el conjunto."
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Pruébalo en tu *próxima charla*",
+   "pasos": [
+    [
+     "Mira y escucha",
+     "Deja el móvil fuera de la vista."
+    ],
+    [
+     "Baja el ritmo",
+     "Haz una pausa antes de responder."
+    ],
+    [
+     "Cuida el tono",
+     "Di la misma frase de dos formas."
+    ],
+    [
+     "Pregunta",
+     "«¿Te he entendido bien?»"
+    ]
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Guárdalo y *envíaselo* a quien lo necesite"
+  }
+ ]
+}

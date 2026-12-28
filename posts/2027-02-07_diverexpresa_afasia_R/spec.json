@@ -1,0 +1,40 @@
+{
+ "eje": "DIVEREXPRESA",
+ "tema": "AFASIA",
+ "reel": true,
+ "reel_guion": [
+  {
+   "texto": "«Pásame el… *el… eso*»",
+   "icono": "bocadillo"
+  },
+  {
+   "texto": "Sabe lo que quiere. *La palabra no llega*",
+   "icono": "pregunta"
+  },
+  {
+   "texto": "Tras un ictus puede aparecer *la afasia*",
+   "icono": "reloj"
+  },
+  {
+   "texto": "Usa frases cortas y *baja la tele*",
+   "icono": "check"
+  },
+  {
+   "texto": "Un gesto o un dibujo *también valen*",
+   "icono": "bocadillo"
+  },
+  {
+   "texto": "En DVITAS la trabajamos con *DIVEREXPRESA*",
+   "icono": "check"
+  },
+  {
+   "texto": "Envíaselo a *su familia*",
+   "icono": "corazon"
+  },
+  {
+   "texto": "Y la próxima vez que diga «eso»… *espera*",
+   "icono": "cara"
+  }
+ ],
+ "slides": []
+}

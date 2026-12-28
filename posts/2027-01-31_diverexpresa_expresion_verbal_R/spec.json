@@ -1,0 +1,40 @@
+{
+ "eje": "DIVEREXPRESA",
+ "tema": "EXPRESIÓN VERBAL",
+ "reel": true,
+ "reel_guion": [
+  {
+   "texto": "«No, no me has *entendido*»",
+   "icono": "bocadillo"
+  },
+  {
+   "texto": "Lo explicas tres veces, *cada vez más largo*",
+   "icono": "reloj"
+  },
+  {
+   "texto": "Explicarse mejor *no es hablar más*",
+   "icono": "check"
+  },
+  {
+   "texto": "Di primero *lo importante*",
+   "icono": "bocadillo"
+  },
+  {
+   "texto": "Luego, *un ejemplo*. Y para",
+   "icono": "check"
+  },
+  {
+   "texto": "La expresión se entrena: *DIVEREXPRESA*",
+   "icono": "bocadillo"
+  },
+  {
+   "texto": "Envíaselo a quien *se enrolla*",
+   "icono": "corazon"
+  },
+  {
+   "texto": "Y te dirá: *«No me has entendido»*",
+   "icono": "bocadillo"
+  }
+ ],
+ "slides": []
+}

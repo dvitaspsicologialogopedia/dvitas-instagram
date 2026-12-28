@@ -1,0 +1,62 @@
+{
+ "fondo": "azul",
+ "eje": "DIVEREXPRESA",
+ "tema": "TRASTORNO DEL LENGUAJE",
+ "reel": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "titulo": "Lo entiende todo… *¿o lo parece?*",
+   "subtitulo": "El trastorno del lenguaje a veces pasa desapercibido."
+  },
+  {
+   "tipo": "cita",
+   "cita": "No es pereza ni *falta de interés*"
+  },
+  {
+   "tipo": "mito",
+   "titulo": "Mito vs *realidad*",
+   "mito": "Le pasa porque en casa se hablan dos idiomas.",
+   "realidad": "Aprender más de un idioma **no causa** el trastorno del desarrollo del lenguaje. Es una dificultad **del neurodesarrollo** y suele mantenerse al crecer."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Señales para *consultar*",
+   "numerada": true,
+   "items": [
+    "Le cuesta **encontrar la palabra**",
+    "Sus frases son **cortas o desordenadas**",
+    "Se pierde con **instrucciones largas**",
+    "Le cuesta **contar qué ha hecho**",
+    "Tiene dificultades al **leer o escribir**"
+   ],
+   "aviso": true
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Lo que sí puedes hacer *hoy*",
+   "pasos": [
+    [
+     "Una idea cada vez",
+     "Divide las instrucciones en pasos."
+    ],
+    [
+     "Espera unos segundos",
+     "Dale tiempo antes de ayudar."
+    ],
+    [
+     "Devuelve la frase",
+     "Repítela bien, sin regañar."
+    ],
+    [
+     "Habla con su colegio",
+     "Pregunta qué observan en clase."
+    ]
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Guárdalo y *envíaselo* a quien lo necesite"
+  }
+ ]
+}

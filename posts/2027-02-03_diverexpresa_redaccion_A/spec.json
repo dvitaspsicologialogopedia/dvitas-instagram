@@ -1,0 +1,59 @@
+{
+ "fondo": "azul",
+ "eje": "DIVEREXPRESA",
+ "tema": "REDACCIÓN",
+ "reel": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "titulo": "Lo explicas bien, pero *escribirlo cuesta*",
+   "subtitulo": "Un correo, un trabajo o un informe también se entrenan."
+  },
+  {
+   "tipo": "cita",
+   "cita": "Escribir claro empieza por *ordenar las ideas*"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Lo que suele *enredar un texto*",
+   "items": [
+    "Empezar **sin saber** qué quieres decir",
+    "Frases que **no terminan nunca**",
+    "Varias ideas en el **mismo párrafo**",
+    "Dejar lo importante **para el final**"
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "Mito vs *realidad*",
+   "mito": "Escribir bien es usar palabras difíciles.",
+   "realidad": "Escribir bien es que **te entiendan a la primera**. Las frases cortas y las palabras conocidas ayudan."
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Prueba con tu *próximo texto*",
+   "pasos": [
+    [
+     "Di la idea en voz alta",
+     "Como si la contaras a alguien."
+    ],
+    [
+     "Escribe esa frase",
+     "Será tu punto de partida."
+    ],
+    [
+     "Una idea por párrafo",
+     "Si cambias de idea, cambia de línea."
+    ],
+    [
+     "Léelo en voz alta",
+     "Si te ahogas, sobra texto."
+    ]
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Guárdalo y *envíaselo* a quien lo necesite"
+  }
+ ]
+}

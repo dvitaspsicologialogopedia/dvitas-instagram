@@ -153,3 +153,12 @@ Formato: `AAAA-MM-DD | A/B | EJE | tema | gancho | notas`
 2026-12-28 | A | EVALUACIÓN NEUROPSICOLÓGICA | Cuándo evaluar tras el primer trimestre («Lo que dice la evidencia») | ¿Evaluar ya o esperar más? | automático; formato ganador (gancho-pregunta + cita + mito + señales + tarjetas + pasos)
 2026-12-28 | B | ACTUALIDAD | Vacaciones activas: una hora de movimiento al día y sueño sin pantallas (temporada) | Vacaciones: menos sofá y más paseo | automático; carrusel solo FB/TikTok/GBP; Reel 20:30 (gancho Reel: «Mamá, ¿me dejas la tablet otro ratito?»). Sin noticia válida nueva en 7 días (Infocop: Navidad ya cubierta; resto fuera de plazo) → tema de temporada. Fuente: AEP, Comité de Promoción de la Salud, consejos para unas Navidades saludables (28/12/2022)
 2026-12-28 | ANALISIS | Estefanía confirma la propuesta: del 29/12/2026 al 11/01/2027 el carrusel A pasa a 21:00 (L, M, X, D), 15:30 (J, V) y 19:00 (S), stories a +5 min y +1 h 30 min; el Reel empieza siempre con una escena de casa con niños o familia. Revisar el 11/01/2027.
+2027-01-13 | A | DIVEREXPRESA | Presentación del método | Sabes qué decir, pero no te sale | programado el 28/12/2026 a petición de Estefanía
+2027-01-17 | REEL | DIVEREXPRESA | Miedo a hablar en público | «¿Quién quiere salir primero?» | programado el 28/12/2026 a petición de Estefanía
+2027-01-20 | A | DIVEREXPRESA | Trastorno del lenguaje (TDL) | Lo entiende todo… ¿o lo parece? | programado el 28/12/2026 a petición de Estefanía. Fuente: NIDCD
+2027-01-24 | REEL | DIVEREXPRESA | Disfonía | «¿Estás bien? Te noto la voz rara» | programado el 28/12/2026 a petición de Estefanía. Fuente: NIDCD
+2027-01-27 | A | DIVEREXPRESA | Comunicación no verbal | Dices que sí. Tu cara, no | programado el 28/12/2026 a petición de Estefanía
+2027-01-31 | REEL | DIVEREXPRESA | Expresión verbal | «No, no me has entendido» | programado el 28/12/2026 a petición de Estefanía
+2027-02-03 | A | DIVEREXPRESA | Redacción | Lo explicas bien, pero escribirlo cuesta | programado el 28/12/2026 a petición de Estefanía
+2027-02-07 | REEL | DIVEREXPRESA | Afasia | «Pásame el… el… eso» | programado el 28/12/2026 a petición de Estefanía. Fuente: NIDCD
+2027-02-17 | A | DIVEREXPRESA | Hablar en público | ¿Te toca exponer y te bloqueas? | programado el 28/12/2026 a petición de Estefanía

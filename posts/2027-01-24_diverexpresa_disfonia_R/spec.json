@@ -1,0 +1,40 @@
+{
+ "eje": "DIVEREXPRESA",
+ "tema": "DISFONÍA",
+ "reel": true,
+ "reel_guion": [
+  {
+   "texto": "«¿Estás bien? *Te noto la voz rara*»",
+   "icono": "movil"
+  },
+  {
+   "texto": "Sí. Es que *ya es jueves*",
+   "icono": "cara"
+  },
+  {
+   "texto": "Hablas todo el día *por encima del ruido*",
+   "icono": "bocadillo"
+  },
+  {
+   "texto": "Carraspeas. Subes el volumen. *Y sigues*",
+   "icono": "reloj"
+  },
+  {
+   "texto": "¿Más de tres semanas? *Pide revisión médica*",
+   "icono": "check"
+  },
+  {
+   "texto": "Después, entrena tu voz con *DIVEREXPRESA*",
+   "icono": "bocadillo"
+  },
+  {
+   "texto": "Envíaselo a quien *termina sin voz*",
+   "icono": "corazon"
+  },
+  {
+   "texto": "Antes de que le pregunten: *¿estás bien?*",
+   "icono": "pregunta"
+  }
+ ],
+ "slides": []
+}
