@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "EVALUACIÓN NEUROPSICOLÓGICA", "tema": "CUÁNDO EVALUAR", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Evaluar ya o *esperar más*?", "subtitulo": "Lo que dice la evidencia sobre cuándo evaluar."},
+  {"tipo": "cita", "cita": "Esperar a ver si mejora *también es una decisión*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Es pronto: mejor esperar a ver si repite curso.", "realidad": "Detectar a tiempo permite **ajustar los apoyos antes** de que se acumulen la frustración y el retraso."},
+  {"tipo": "lista", "titulo": "Señales para *no esperar más*", "numerada": true, "items": ["Le cuesta **leer, escribir o calcular** más que a sus compañeros", "Se esfuerza mucho y **no le luce**", "Se **distrae** u olvida las cosas a diario", "Los deberes acaban en **llanto o enfado**", "El colegio **os ha avisado** más de una vez"], "aviso": true},
+  {"tipo": "tarjetas", "titulo": "Qué aporta *una evaluación*", "tarjetas": [["Un mapa", "Fortalezas y dificultades."], ["Un porqué", "Qué hay detrás de las notas."], ["Un plan", "Pautas para casa y colegio."], ["Tranquilidad", "Saber, en vez de suponer."]]},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Anota lo que ves", "En qué tarea, cuándo y cuánto dura."], ["Habla con su tutor", "Pide su visión a la vuelta de las fiestas."], ["Consulta si se repite", "Mejor pronto que tarde."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

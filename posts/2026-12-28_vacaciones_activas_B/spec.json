@@ -1,0 +1,18 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "VACACIONES ACTIVAS", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Vacaciones: menos sofá y *más paseo*", "subtitulo": "Lo que recomiendan los pediatras estas fiestas."},
+  {"tipo": "tarjetas", "titulo": "Qué *recomiendan*", "tarjetas": [["Una hora de movimiento", "Al día, también en vacaciones."], ["Planes en familia", "Paseos, ver las luces, bici."], ["Horarios de sueño", "Sin trasnochar ante una pantalla."], ["Pantallas fuera", "Un rato antes de dormir."]]},
+  {"tipo": "cita", "cita": "Las vacaciones también son *para moverse juntos*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "En vacaciones da igual el horario.", "realidad": "Acostarse tarde frente a una pantalla y levantarse a mediodía **desajusta el sueño**. Mantener una **rutina** ayuda."},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Elige un paseo", "Después de comer, sin móviles."], ["Pon hora a las pantallas", "Y apágalas antes de dormir."], ["Queda con amigos", "Planes activos al aire libre."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ],
+ "reel_guion": [
+  {"texto": "«Mamá, ¿me dejas *la tablet* otro ratito?»", "icono": "movil"},
+  {"texto": "Y ya van *tres horas* de sofá", "icono": "reloj"},
+  {"texto": "Los pediatras lo recuerdan: *una hora de movimiento* al día", "icono": "check"},
+  {"texto": "Un paseo para ver las luces *ya cuenta*", "icono": "corazon"},
+  {"texto": "Y las pantallas, fuera *antes de dormir*", "icono": "luna"},
+  {"texto": "Envíaselo a quien tenga *el sofá ocupado*", "icono": "corazon"},
+  {"texto": "Antes de oír otra vez *«¿otro ratito?»*", "icono": "pregunta"}
+ ]}
