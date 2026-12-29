@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "PSICOLOGÍA INFANTIL", "tema": "AUTOESTIMA", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Le dices *«qué listo eres»?*", "subtitulo": "Cómo elogiar para que crezca su autoestima."},
+  {"tipo": "cita", "cita": "Lo que más le ayuda es *sentirse visto*, no etiquetado"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Cuanto más le digas que es listo, más seguro se sentirá.", "realidad": "Las etiquetas pueden hacer que **evite los retos** por miedo a fallar. Describir **lo que hizo** le da una seguridad más estable."},
+  {"tipo": "tarjetas", "titulo": "Cambia la *etiqueta*", "tarjetas": [["«Qué listo»", "«Has probado otra forma»"], ["«Eres un artista»", "«Cuántos colores has usado»"], ["«Qué bueno eres»", "«Has ayudado a tu hermano»"], ["«Lo haces perfecto»", "«Se nota que has practicado»"]]},
+  {"tipo": "lista", "titulo": "Señales para *consultar*", "numerada": true, "items": ["Dice a menudo **«soy tonto»** o «no valgo»", "**Abandona** en cuanto algo cuesta", "Evita probar cosas **nuevas**", "Se **hunde** con cualquier error", "Lleva semanas **más triste** o irritable"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Describe, no juzgues", "Di qué has visto que ha hecho."], ["Valora el proceso", "El intento, no solo el resultado."], ["Normaliza el error", "«Equivocarse es parte de aprender»."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

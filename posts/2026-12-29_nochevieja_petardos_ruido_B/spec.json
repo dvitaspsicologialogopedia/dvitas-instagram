@@ -1,0 +1,18 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "NOCHEVIEJA Y RUIDO", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Petardos en Nochevieja: *si le cuesta el ruido*", "subtitulo": "Cómo preparar a niños con autismo o muy sensibles al sonido."},
+  {"tipo": "cita", "cita": "Lo que para unos es fiesta, para otros *es un susto tras otro*"},
+  {"tipo": "pasos", "titulo": "Antes de la *noche*", "pasos": [["Explícale qué pasará", "Qué va a oír, cuándo y dónde estaréis."], ["Haced un plan juntos", "Que participe y sepa qué esperar."], ["Prepara un rincón", "Sus objetos de calma, a mano."]]},
+  {"tipo": "tarjetas", "titulo": "Lo que *ayuda*", "tarjetas": [["Orejeras", "Reducen el ruido."], ["Verlo en la tele", "Alivia y distrae."], ["Tu calma", "Tu tono le sirve de guía."], ["Rutina de sueño", "Baño, música suave o cuento."]]},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si lo expones al ruido, se acostumbrará antes.", "realidad": "Forzarlo puede **aumentar el miedo**. Anticipar y darle **control** sobre el plan suele ayudar más."},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ],
+ "reel_guion": [
+  {"texto": "«Mamá, ¿cuándo *paran* los petardos?»", "icono": "pregunta"},
+  {"texto": "Y se tapa los oídos *otra vez*", "icono": "cara"},
+  {"texto": "Para algunos niños, el ruido es *mucho más intenso*", "icono": "bocadillo"},
+  {"texto": "Explícale antes *qué va a oír*", "icono": "reloj"},
+  {"texto": "Orejeras, su rincón y *tu calma*", "icono": "check"},
+  {"texto": "Envíaselo a quien tenga un niño *sensible al ruido*", "icono": "corazon"},
+  {"texto": "Para que la próxima vez no pregunte *«¿cuándo paran?»*", "icono": "luna"}
+ ]}

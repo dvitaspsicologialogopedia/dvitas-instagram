@@ -162,3 +162,5 @@ Formato: `AAAA-MM-DD | A/B | EJE | tema | gancho | notas`
 2027-02-03 | A | DIVEREXPRESA | Redacción | Lo explicas bien, pero escribirlo cuesta | programado el 28/12/2026 a petición de Estefanía
 2027-02-07 | REEL | DIVEREXPRESA | Afasia | «Pásame el… el… eso» | programado el 28/12/2026 a petición de Estefanía. Fuente: NIDCD
 2027-02-17 | A | DIVEREXPRESA | Hablar en público | ¿Te toca exponer y te bloqueas? | programado el 28/12/2026 a petición de Estefanía
+2026-12-29 | A | PSICOLOGÍA INFANTIL | Autoestima: elogio descriptivo frente a etiquetas («qué listo eres») | ¿Le dices «qué listo eres»? | automático; formato ganador (gancho-pregunta + cita + mito + tarjetas + señales + pasos); primera semana con hora de prueba 21:00
+2026-12-29 | B | ACTUALIDAD | Nochevieja y petardos: niños con autismo o sensibles al ruido (temporada) | Petardos en Nochevieja: si le cuesta el ruido | automático; carrusel solo FB/TikTok/GBP; Reel 20:30 (gancho Reel: «Mamá, ¿cuándo paran los petardos?»). Sin noticia válida nueva en 7 días (lo hallado era de enero–agosto 2026) → tema de temporada. Fuente: Patient (patient.info), guía revisada por la Dra. Sarah Jarvis (31/10/2021)
