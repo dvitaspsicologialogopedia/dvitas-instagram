@@ -1,0 +1,18 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "SUEÑO TRAS FIESTAS", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Tras las fiestas: *recupera su sueño*", "subtitulo": "Una semana antes del cole, en pequeños pasos."},
+  {"tipo": "cita", "cita": "El sueño no se recupera de golpe: *se ajusta poco a poco*"},
+  {"tipo": "pasos", "titulo": "Empieza *una semana antes*", "pasos": [["Adelanta 10–20 minutos", "Cada día, al acostarse y al levantarse."], ["Mismo horario siempre", "También el fin de semana."], ["Hora de cole", "En edad escolar, entre las 20:00 y las 21:00."]]},
+  {"tipo": "tarjetas", "titulo": "Lo que *ayuda*", "tarjetas": [["Sin pantallas", "Al menos una hora antes."], ["Cena ligera", "Dos horas antes de dormir."], ["Menos azúcar", "Sobre todo por la tarde."], ["Cuarto oscuro", "Y sin dispositivos."]]},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "La noche antes del cole lo acuesto pronto y listo.", "realidad": "Un cambio brusco **cuesta más**. Los **pequeños ajustes diarios** suelen funcionar mejor."},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ],
+ "reel_guion": [
+  {"texto": "«Mamá, *cinco minutitos más*, porfa»", "icono": "reloj"},
+  {"texto": "Y ya son las *once de la noche*", "icono": "luna"},
+  {"texto": "Tras las fiestas, el sueño se *desordena*", "icono": "cara"},
+  {"texto": "Adelanta *10 o 20 minutos* cada día", "icono": "reloj"},
+  {"texto": "Una semana antes del cole, *sin pantallas* al dormir", "icono": "movil"},
+  {"texto": "Envíaselo a quien vuelva *al cole* en enero", "icono": "corazon"},
+  {"texto": "Y la próxima vez no harán falta *«cinco minutitos más»*", "icono": "check"}
+ ]}

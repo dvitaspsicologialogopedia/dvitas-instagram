@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "LOGOPEDIA INFANTIL", "tema": "SEÑALES POR EDAD", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Habla *lo que toca* para su edad?", "subtitulo": "Señales del lenguaje que merecen una consulta."},
+  {"tipo": "cita", "cita": "Cada niño tiene su ritmo, pero *el ritmo también tiene límites*"},
+  {"tipo": "tarjetas", "titulo": "Lo que suele *esperarse*", "tarjetas": [["12 meses", "Balbucea, señala y dice adiós"], ["18 meses", "Usa algunas palabras sueltas"], ["2 años", "Junta dos palabras: «más agua»"], ["3 años", "Hace frases y casi todo se le entiende"]]},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Ya hablará, los niños van más tarde.", "realidad": "Esperar sin mirar **retrasa la ayuda**. Una valoración temprana **resuelve dudas** y, si hace falta, permite actuar antes."},
+  {"tipo": "lista", "titulo": "Señales para *consultar*", "numerada": true, "items": ["A los 12 meses **no balbucea** ni señala", "A los 18 meses **no dice palabras**", "A los 2 años **no junta dos palabras**", "A los 3 años **casi no se le entiende**", "A cualquier edad **pierde palabras** que ya decía"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Háblale mucho", "Pon palabras a lo que hacéis juntos."], ["Dale tiempo", "Espera a que intente responder."], ["Consulta si dudas", "Mejor una valoración que esperar."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}
