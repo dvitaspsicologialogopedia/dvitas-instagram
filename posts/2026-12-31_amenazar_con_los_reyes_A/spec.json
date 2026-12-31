@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "MITOS VS REALIDAD", "tema": "AMENAZAR CON LOS REYES", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "«Si te portas mal, *no vienen los Reyes*»", "subtitulo": "Mito de la semana: amenazar para que obedezca."},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Amenazar con los Reyes hace que se porte mejor.", "realidad": "Una amenaza **lejana** y que casi nunca se cumple **no le enseña** qué hacer en ese momento."},
+  {"tipo": "cita", "cita": "Lo que educa no es el miedo: *es lo que pasa justo después*"},
+  {"tipo": "tarjetas", "titulo": "Cambia *la frase*", "tarjetas": [["«No vienen los Reyes»", "«Si tiras la pelota, la guardamos»"], ["«Te van a traer carbón»", "«Recoge y seguimos jugando»"], ["«Los Reyes te ven»", "«Me ha gustado cómo esperaste»"], ["«Eres malo»", "«Eso no se hace. Vamos a arreglarlo»"]]},
+  {"tipo": "lista", "titulo": "Cuándo conviene *consultar*", "numerada": true, "items": ["Las **rabietas** son casi diarias", "Nada de lo que pruebas **funciona**", "Hay **agresiones** a otros o a sí mismo", "El conflicto **afecta a toda la casa**"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Consecuencia inmediata", "Breve y relacionada con lo que pasó."], ["Di lo que sí quieres", "«Habla bajito», mejor que «no grites»."], ["Fíjate en lo bueno", "Nómbralo en cuanto ocurra."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

@@ -1,0 +1,18 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "UVAS Y NIÑOS", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Uvas con niños: *a su ritmo*", "subtitulo": "Lo que recuerdan los pediatras para esta noche."},
+  {"tipo": "cita", "cita": "Su tráquea es *como su dedo meñique*"},
+  {"tipo": "pasos", "titulo": "Menores de 5: *así, sí*", "pasos": [["Pela la uva", "Y quita las pepitas."], ["Córtala en trozos", "Mitades o cuartos, a lo largo."], ["Sin prisas", "Sentado y sin seguir las campanadas."]]},
+  {"tipo": "tarjetas", "titulo": "Fuera de *su alcance*", "tarjetas": [["Frutos secos", "Pipas, cacahuetes, anacardos"], ["Caramelos duros", "También los de la cabalgata"], ["Peladillas", "Y chocolatitos de botón"], ["Pilas de botón", "Y juguetes pequeños"]]},
+  {"tipo": "lista", "titulo": "Si se *atraganta*", "numerada": true, "items": ["Llama al **112**", "Mantén la calma y **anímale a toser**", "No le zarandees ni metas **los dedos a ciegas**"]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ],
+ "reel_guion": [
+  {"texto": "«¡Corred, que empiezan *las campanadas*!»", "icono": "reloj"},
+  {"texto": "Y el peque quiere *sus doce uvas*", "icono": "pregunta"},
+  {"texto": "Su tráquea es como *su dedo meñique*", "icono": "check"},
+  {"texto": "Pela, quita pepitas y corta *a lo largo*", "icono": "check"},
+  {"texto": "Que coma sentado y *sin seguir el ritmo*", "icono": "reloj"},
+  {"texto": "Envíaselo a quien cene hoy *con niños*", "icono": "corazon"},
+  {"texto": "Y que el año empiece tranquilo *con las campanadas*", "icono": "corazon"}
+ ]}
