@@ -1,0 +1,9 @@
+{"fondo": "azul", "eje": "TRASTORNOS DEL SUEÑO", "tema": "RONQUIDOS INFANTILES", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Tu hijo *ronca* por la noche?", "subtitulo": "3 señales para saber cuándo consultar."},
+  {"tipo": "cita", "cita": "Un niño que ronca *no siempre descansa bien*"},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si ronca es que está profundamente dormido.", "realidad": "El ronquido **casi diario** no es lo habitual en la infancia: puede indicar que **el aire no pasa bien** al dormir."},
+  {"tipo": "lista", "titulo": "3 señales para *consultar*", "numerada": true, "items": ["Ronca **casi todas las noches**, no solo con catarro", "Hace **pausas al respirar**, jadea o duerme con la boca abierta", "De día está **cansado, irritable** o le cuesta atender"], "aviso": true},
+  {"tipo": "pasos", "titulo": "Lo que sí puedes hacer *hoy*", "pasos": [["Observa una semana", "Anota qué noches ronca y cómo duerme."], ["Graba un minuto", "Un audio o vídeo ayuda mucho en consulta."], ["Consulta", "Con su pediatra o un especialista del sueño."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ]}

@@ -1,0 +1,18 @@
+{"fondo": "crema", "eje": "ACTUALIDAD", "tema": "REGALOS DE REYES", "reel": true,
+ "slides": [
+  {"tipo": "portada", "titulo": "Reyes: *menos regalos,* más juego", "subtitulo": "Lo que recomienda un psicólogo para esta semana."},
+  {"tipo": "cita", "cita": "Un buen juguete es *como un escalón*: ni muy fácil ni muy difícil"},
+  {"tipo": "tarjetas", "titulo": "Según su *etapa*", "tarjetas": [["0–1 año", "Texturas y sonidos seguros"], ["1–3 años", "Apilar, encajar, llenar y vaciar"], ["3–6 años", "Cocinitas, disfraces y muñecos"], ["Desde 6", "Juegos de mesa y retos"]]},
+  {"tipo": "lista", "titulo": "La guía de los *4 regalos*", "items": ["Algo que **desea de verdad**", "Algo que **necesita**", "Algo **para vestir**", "Algo **para leer**"]},
+  {"tipo": "pasos", "titulo": "La carta, *juntos*", "pasos": [["Que rodee lo que quiera", "En el catálogo, sin frenarle."], ["Elegid 3 o 4", "Sus favoritos, sentados juntos."], ["Explícale la carta", "Es una lista de deseos, no un pedido."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a quien lo necesite"}
+ ],
+ "reel_guion": [
+  {"texto": "«¡Mamá, quiero *todo el catálogo*!»", "icono": "bocadillo"},
+  {"texto": "Y la carta ya no cabe *en el sobre*", "icono": "pregunta"},
+  {"texto": "Un buen juguete es como *un escalón*", "icono": "check"},
+  {"texto": "Algo que desea, que necesita, *para vestir y leer*", "icono": "check"},
+  {"texto": "Y uno gratis: *tiempo juntos*", "icono": "corazon"},
+  {"texto": "Envíaselo a quien esté *con la carta*", "icono": "corazon"},
+  {"texto": "Porque mañana volverá a *abrir el catálogo…*", "icono": "bocadillo"}
+ ]}
