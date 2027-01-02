@@ -1,0 +1,10 @@
+{"fondo": "azul", "eje": "PAREJAS", "tema": "CARGA MENTAL", "reel": false,
+ "slides": [
+  {"tipo": "portada", "titulo": "¿Quién se acuerda de *todo* en casa?", "subtitulo": "La carga mental también se reparte."},
+  {"tipo": "cita", "cita": "No es solo hacer las tareas: *es tener que acordarse* de todas"},
+  {"tipo": "lista", "titulo": "Señales de que *la carga no está repartida*", "numerada": true, "items": ["Uno **apunta, recuerda y organiza**; el otro «ayuda»", "Se oye mucho **«dime qué hago»**", "Uno **no desconecta** ni en vacaciones", "Las discusiones empiezan por **olvidos pequeños**", "Uno se siente **solo al frente** de la casa"], "aviso": true},
+  {"tipo": "mito", "titulo": "Mito vs *realidad*", "mito": "Si me lo pides, lo hago: eso ya es repartir.", "realidad": "Repartir es **hacerse cargo de principio a fin**: acordarse, planificar y hacerlo, sin que el otro tenga que pedirlo."},
+  {"tipo": "tarjetas", "titulo": "Lo que *no se ve*", "tarjetas": [["Citas y papeles", "Médico, colegio, recibos."], ["La nevera", "Saber qué falta antes de que falte."], ["Los niños", "Ropa, mochila, cumpleaños."], ["Las fechas", "Regalos, familia, vacaciones."]]},
+  {"tipo": "pasos", "titulo": "Lo que sí podéis hacer *hoy*", "pasos": [["Haced la lista invisible", "Todo lo que hay que recordar, por escrito."], ["Repartid áreas enteras", "Quien lleva algo, lo lleva completo."], ["Revisadlo cada semana", "Diez minutos, sin reproches."]]},
+  {"tipo": "cta", "titulo": "Guárdalo y *envíaselo* a tu pareja"}
+ ]}

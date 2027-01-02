@@ -1,0 +1,87 @@
+{
+ "fondo": "crema",
+ "eje": "ACTUALIDAD",
+ "tema": "VUELTA AL COLE",
+ "reel": true,
+ "slides": [
+  {
+   "tipo": "portada",
+   "titulo": "Vuelta al cole: *¿y si no quiere ir?*",
+   "subtitulo": "Qué recomiendan los pediatras tras las vacaciones."
+  },
+  {
+   "tipo": "cita",
+   "cita": "Duele de verdad, aunque *el origen sean los nervios*"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Señales que *conviene mirar*",
+   "numerada": true,
+   "items": [
+    "**Dolor de tripa o de cabeza** por las mañanas",
+    "Molestias en **días de clase**, no el fin de semana",
+    "**Náuseas o mareo** antes de salir de casa",
+    "Quejas que **desaparecen** si se queda en casa"
+   ],
+   "aviso": true
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Lo que sí puedes hacer *hoy*",
+   "pasos": [
+    [
+     "Escucha el motivo",
+     "Pregunta qué le preocupa y buscad soluciones juntos."
+    ],
+    [
+     "Firmeza con cariño",
+     "Volver al cole es el plan, sin alargar la despedida."
+    ],
+    [
+     "Habla con el colegio",
+     "Su tutor puede ayudar a que vuelva tranquilo."
+    ]
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "Mito vs *realidad*",
+   "mito": "Si le duele la tripa, mejor que se quede unos días en casa.",
+   "realidad": "Si el médico descarta una causa física, **volver pronto** suele ayudar más. Si dura **más de una semana**, consulta con un profesional."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Guárdalo y *envíaselo* a quien lo necesite"
+  }
+ ],
+ "reel_guion": [
+  {
+   "texto": "«Mamá, me duele *la tripa*… no quiero ir»",
+   "icono": "bocadillo"
+  },
+  {
+   "texto": "Y es el primer día *después de Reyes*",
+   "icono": "reloj"
+  },
+  {
+   "texto": "El dolor es real, aunque el origen *sean los nervios*",
+   "icono": "cara"
+  },
+  {
+   "texto": "Escucha qué le preocupa y vuelve *sin alargar la despedida*",
+   "icono": "corazon"
+  },
+  {
+   "texto": "Si dura más de una semana, *consulta*",
+   "icono": "pregunta"
+  },
+  {
+   "texto": "Envíaselo a quien prepara *la mochila esta semana*",
+   "icono": "corazon"
+  },
+  {
+   "texto": "Antes de que vuelva a decirte *«me duele la tripa…»*",
+   "icono": "bocadillo"
+  }
+ ]
+}
